@@ -1,0 +1,69 @@
+
+# 2026-11-25T02:47:01  /home/connor/projects/introAI/connect4/.venv/bin/python -m nn.train_score --run pca_k24_6x64_s0 --data nn_data/solver_300k.npz --blocks 6 --channels 64 --epochs 20 --seed 0 --pca 24
+/home/connor/projects/introAI/connect4/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:484: UserWarning: Found GPU1 NVIDIA GeForce GTX 750 Ti which is of compute capability (CC) 5.0.
+The following list shows the CCs this version of PyTorch was built for and the hardware CCs it supports:
+- 7.5 which supports hardware CC >=7.5,<8.0
+- 8.0 which supports hardware CC >=8.0,<9.0 except {8.7}
+- 8.6 which supports hardware CC >=8.6,<9.0 except {8.7}
+- 9.0 which supports hardware CC >=9.0,<10.0
+- 10.0 which supports hardware CC >=10.0,<11.0 except {10.1}
+- 12.0 which supports hardware CC >=12.0,<13.0
+Your installed torch==2.14.1+cu130 does not include kernels for this GPU. Reinstall the same version against a CUDA build that does, e.g.:
+  For CUDA 12.6 use pip install torch==2.14.1 --index-url https://download.pytorch.org/whl/cu126
+  _warn_unsupported_code(d, device_cc, code_ccs)
+/home/connor/projects/introAI/connect4/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:602: UserWarning: 
+NVIDIA GeForce GTX 750 Ti with CUDA capability sm_50 is not compatible with the current PyTorch installation.
+The current PyTorch install supports CUDA capabilities sm_75 sm_80 sm_86 sm_90 sm_100 sm_120.
+If you want to use the NVIDIA GeForce GTX 750 Ti GPU with PyTorch, please check the instructions at https://pytorch.org/get-started/locally/
+
+  queued_call()
+[02:47:02] PCA input projection: 24 components keep 70.5% of the variance of the 84 stone cells
+[02:47:02] run pca_k24_6x64_s0 on cuda:0: 502905 params; {'positions': 300000, 'duplicates_dropped': 0, 'hard_positions': 0, 'train': 294135, 'val': 5865}
+[02:47:18] epoch 1/20  loss 4.1983 (p 1.633 v 0.743 s 0.539 r 1.655)  val-opt[combo1] 0.3000  BENCH combo1 0.2873 (policy 0.2937, score 0.2903; no mirror 0.3063)  keeps 0.4864  15s
+[02:47:25] epoch 2/20  loss 3.2919 (p 1.331 v 0.538 s 0.355 r 1.337)  val-opt[combo4] 0.3335  BENCH combo4 0.3443 (policy 0.3027, score 0.3567; no mirror 0.3460)  keeps 0.5258  7s
+[02:47:33] epoch 3/20  loss 2.9928 (p 1.227 v 0.469 s 0.301 r 1.230)  val-opt[policy] 0.3403  BENCH policy 0.3543 (policy 0.3543, score 0.3553; no mirror 0.3307)  keeps 0.5403  7s
+[02:47:40] epoch 4/20  loss 2.8283 (p 1.169 v 0.427 s 0.273 r 1.173)  val-opt[policy] 0.3578  BENCH policy 0.3617 (policy 0.3617, score 0.3423; no mirror 0.3570)  keeps 0.5403  7s
+[02:47:47] epoch 5/20  loss 2.7057 (p 1.128 v 0.392 s 0.249 r 1.133)  val-opt[policy] 0.3639  BENCH policy 0.3543 (policy 0.3543, score 0.3443; no mirror 0.3483)  keeps 0.5291  7s
+[02:47:54] epoch 6/20  loss 2.6120 (p 1.098 v 0.364 s 0.229 r 1.103)  val-opt[combo0.5] 0.3795  BENCH combo0.5 0.3637 (policy 0.3623, score 0.3647; no mirror 0.3653)  keeps 0.5347  7s
+[02:48:01] epoch 7/20  loss 2.5414 (p 1.075 v 0.345 s 0.213 r 1.081)  val-opt[policy] 0.4273  BENCH policy 0.4030 (policy 0.4030, score 0.4093; no mirror 0.4013)  keeps 0.5703  7s
+[02:48:08] epoch 8/20  loss 2.4773 (p 1.055 v 0.325 s 0.198 r 1.062)  val-opt[score] 0.4933  BENCH score 0.4673 (policy 0.4673, score 0.4673; no mirror 0.4643)  keeps 0.6279  7s
+[02:48:15] epoch 9/20  loss 2.4294 (p 1.040 v 0.312 s 0.186 r 1.047)  val-opt[score] 0.5745  BENCH score 0.5467 (policy 0.5443, score 0.5467; no mirror 0.5400)  keeps 0.7006  7s
+[02:48:22] epoch 10/20  loss 2.3807 (p 1.026 v 0.295 s 0.176 r 1.032)  val-opt[combo0.5] 0.6563  BENCH combo0.5 0.6357 (policy 0.6313, score 0.6347; no mirror 0.6367)  keeps 0.7765  7s
+[02:48:29] epoch 11/20  loss 2.3382 (p 1.013 v 0.282 s 0.166 r 1.018)  val-opt[policy] 0.7373  BENCH policy 0.7120 (policy 0.7120, score 0.7117; no mirror 0.7050)  keeps 0.8318  7s
+[02:48:36] epoch 12/20  loss 2.2997 (p 1.001 v 0.268 s 0.159 r 1.006)  val-opt[combo2] 0.7989  BENCH combo2 0.7607 (policy 0.7580, score 0.7587; no mirror 0.7540)  keeps 0.8618  7s
+[02:48:44] epoch 13/20  loss 2.2566 (p 0.988 v 0.252 s 0.150 r 0.992)  val-opt[combo1] 0.8347  BENCH combo1 0.8010 (policy 0.7990, score 0.7967; no mirror 0.7887)  keeps 0.8908  7s
+[02:48:51] epoch 14/20  loss 2.2197 (p 0.977 v 0.240 s 0.143 r 0.980)  val-opt[combo4] 0.8572  BENCH combo4 0.8220 (policy 0.8237, score 0.8207; no mirror 0.8147)  keeps 0.9053  7s
+[02:48:58] epoch 15/20  loss 2.1889 (p 0.967 v 0.227 s 0.138 r 0.970)  val-opt[policy] 0.8687  BENCH policy 0.8373 (policy 0.8373, score 0.8360; no mirror 0.8267)  keeps 0.9114  7s
+[02:49:05] epoch 16/20  loss 2.1587 (p 0.959 v 0.214 s 0.132 r 0.960)  val-opt[combo1] 0.8818  BENCH combo1 0.8460 (policy 0.8467, score 0.8487; no mirror 0.8403)  keeps 0.9166  7s
+[02:49:12] epoch 17/20  loss 2.1332 (p 0.951 v 0.204 s 0.128 r 0.952)  val-opt[combo4] 0.8870  BENCH combo4 0.8550 (policy 0.8560, score 0.8557; no mirror 0.8477)  keeps 0.9246  7s
+[02:49:19] epoch 18/20  loss 2.1166 (p 0.947 v 0.197 s 0.125 r 0.946)  val-opt[combo2] 0.8916  BENCH combo2 0.8590 (policy 0.8583, score 0.8577; no mirror 0.8483)  keeps 0.9274  7s
+[02:49:26] epoch 19/20  loss 2.1048 (p 0.943 v 0.191 s 0.124 r 0.942)  val-opt[combo1] 0.8941  BENCH combo1 0.8640 (policy 0.8613, score 0.8607; no mirror 0.8520)  keeps 0.9306  7s
+[02:49:33] epoch 20/20  loss 2.0980 (p 0.941 v 0.189 s 0.123 r 0.940)  val-opt[combo1] 0.8984  BENCH combo1 0.8647 (policy 0.8637, score 0.8640; no mirror 0.8533)  keeps 0.9325  7s
+[02:49:33] done. best val optimal 0.8984. Next: python -m nn.eval_score --runs pca_k24_6x64_s0
+
+# 2026-11-25T02:49:34  /home/connor/projects/introAI/connect4/.venv/bin/python -m nn.evaluate --run pca_k24_6x64_s0 --model best.npz --backend torch --sims 50,200 --skip ladder,hypothesis
+/home/connor/projects/introAI/connect4/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:484: UserWarning: Found GPU1 NVIDIA GeForce GTX 750 Ti which is of compute capability (CC) 5.0.
+The following list shows the CCs this version of PyTorch was built for and the hardware CCs it supports:
+- 7.5 which supports hardware CC >=7.5,<8.0
+- 8.0 which supports hardware CC >=8.0,<9.0 except {8.7}
+- 8.6 which supports hardware CC >=8.6,<9.0 except {8.7}
+- 9.0 which supports hardware CC >=9.0,<10.0
+- 10.0 which supports hardware CC >=10.0,<11.0 except {10.1}
+- 12.0 which supports hardware CC >=12.0,<13.0
+Your installed torch==2.14.1+cu130 does not include kernels for this GPU. Reinstall the same version against a CUDA build that does, e.g.:
+  For CUDA 12.6 use pip install torch==2.14.1 --index-url https://download.pytorch.org/whl/cu126
+  _warn_unsupported_code(d, device_cc, code_ccs)
+/home/connor/projects/introAI/connect4/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:602: UserWarning: 
+NVIDIA GeForce GTX 750 Ti with CUDA capability sm_50 is not compatible with the current PyTorch installation.
+The current PyTorch install supports CUDA capabilities sm_75 sm_80 sm_86 sm_90 sm_100 sm_120.
+If you want to use the NVIDIA GeForce GTX 750 Ti GPU with PyTorch, please check the instructions at https://pytorch.org/get-started/locally/
+
+  queued_call()
+[02:49:35] backend torch (main process on cuda:0, workers on 1-thread CPU torch)
+[02:49:35] accuracy vs perfect play (3000 positions) ...
+[02:49:40]   MCTS 50 sims: optimal 0.892 keeps 0.957
+[02:49:56]   MCTS 200 sims: optimal 0.899 keeps 0.961
+[02:49:56]   policy optimal 0.865 keeps 0.932, value accuracy 0.855
+[02:49:56]   95% CI of policy optimal on 3000 positions: 0.852 - 0.876 (+-1.2 points)
+[02:50:05] tactics: nn_policy 0.96, nn_mcts50 0.96, nn_mcts200 0.96
+[02:50:05] wrote /home/connor/projects/introAI/connect4/runs/pca_k24_6x64_s0/eval.json (30s)

@@ -1,0 +1,67 @@
+{
+  "phase": "supervised_score",
+  "created": "2026-11-25T03:09:55",
+  "args": {
+    "data": "nn_data/solver_300k.npz",
+    "hard": "nn_data/lda_focus_control.npz",
+    "hard_weight": 2.0,
+    "run": "lda_lda_focus_control_w2_6x64_s0",
+    "init": "",
+    "epochs": 20,
+    "batch": 1024,
+    "lr": 0.002,
+    "weight_decay": 0.0001,
+    "blocks": 6,
+    "channels": 64,
+    "policy_temp": 1.0,
+    "rank_temp": 1.0,
+    "value_weight": 0.5,
+    "score_weight": 1.0,
+    "rank_weight": 1.0,
+    "ema": 0.999,
+    "val_frac": 0.02,
+    "val_max": 60000,
+    "device": "auto",
+    "seed": 0,
+    "max_steps": 0,
+    "speed": "safe",
+    "pca": 0
+  },
+  "device": "cuda:0",
+  "model": {
+    "blocks": 6,
+    "channels": 64,
+    "policy_channels": 2,
+    "value_channels": 4,
+    "value_hidden": 64,
+    "score_head": true,
+    "score_channels": 8,
+    "score_hidden": 128
+  },
+  "params": 502905,
+  "data": {
+    "positions": 300000,
+    "duplicates_dropped": 60000,
+    "hard_positions": 60000,
+    "train": 294135,
+    "val": 4680
+  },
+  "init": null,
+  "speed": {
+    "speed": "safe",
+    "cudnn_benchmark": true,
+    "tf32": true
+  },
+  "pca": null,
+  "machine": {
+    "python": "3.12.3",
+    "platform": "Linux-7.0.0-43-generic-x86_64-with-glibc2.39",
+    "cpu_count": 16,
+    "torch": "2.14.1+cu130",
+    "cuda": "13.0",
+    "gpus": [
+      "NVIDIA GeForce RTX 3050",
+      "NVIDIA GeForce GTX 750 Ti"
+    ]
+  }
+}

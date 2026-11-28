@@ -1,0 +1,434 @@
+{
+  "bots": [
+    "pons_perfect",
+    "nn_score_8x128_s0_r1_mcts200",
+    "nn_ens3_score_8x128_mcts200",
+    "nn_distill_ens3_10x192_mcts200",
+    "nn_distill_ens3_12x128_mcts200"
+  ],
+  "matrix": [
+    [
+      null,
+      0.54,
+      0.5275,
+      0.52,
+      0.53
+    ],
+    [
+      0.46,
+      null,
+      0.475,
+      0.4975,
+      0.49
+    ],
+    [
+      0.4725,
+      0.525,
+      null,
+      0.5125,
+      0.51
+    ],
+    [
+      0.48,
+      0.5025,
+      0.4875,
+      null,
+      0.4975
+    ],
+    [
+      0.47,
+      0.51,
+      0.49,
+      0.5025,
+      null
+    ]
+  ],
+  "wdl": {
+    "nn_score_8x128_s0_r1_mcts200": {
+      "nn_ens3_score_8x128_mcts200": [
+        65,
+        60,
+        75
+      ],
+      "nn_distill_ens3_10x192_mcts200": [
+        77,
+        45,
+        78
+      ],
+      "nn_distill_ens3_12x128_mcts200": [
+        69,
+        58,
+        73
+      ],
+      "pons_perfect": [
+        68,
+        48,
+        84
+      ]
+    },
+    "nn_ens3_score_8x128_mcts200": {
+      "nn_score_8x128_s0_r1_mcts200": [
+        75,
+        60,
+        65
+      ],
+      "nn_distill_ens3_10x192_mcts200": [
+        79,
+        47,
+        74
+      ],
+      "nn_distill_ens3_12x128_mcts200": [
+        74,
+        56,
+        70
+      ],
+      "pons_perfect": [
+        70,
+        49,
+        81
+      ]
+    },
+    "nn_distill_ens3_10x192_mcts200": {
+      "nn_score_8x128_s0_r1_mcts200": [
+        78,
+        45,
+        77
+      ],
+      "nn_ens3_score_8x128_mcts200": [
+        74,
+        47,
+        79
+      ],
+      "nn_distill_ens3_12x128_mcts200": [
+        75,
+        49,
+        76
+      ],
+      "pons_perfect": [
+        73,
+        46,
+        81
+      ]
+    },
+    "nn_distill_ens3_12x128_mcts200": {
+      "nn_score_8x128_s0_r1_mcts200": [
+        73,
+        58,
+        69
+      ],
+      "nn_ens3_score_8x128_mcts200": [
+        70,
+        56,
+        74
+      ],
+      "nn_distill_ens3_10x192_mcts200": [
+        76,
+        49,
+        75
+      ],
+      "pons_perfect": [
+        68,
+        52,
+        80
+      ]
+    },
+    "pons_perfect": {
+      "nn_score_8x128_s0_r1_mcts200": [
+        84,
+        48,
+        68
+      ],
+      "nn_ens3_score_8x128_mcts200": [
+        81,
+        49,
+        70
+      ],
+      "nn_distill_ens3_10x192_mcts200": [
+        81,
+        46,
+        73
+      ],
+      "nn_distill_ens3_12x128_mcts200": [
+        80,
+        52,
+        68
+      ]
+    }
+  },
+  "per_bot": {
+    "pons_perfect": {
+      "games": 800,
+      "score": 0.5294,
+      "wins": 326,
+      "draws": 195,
+      "losses": 279,
+      "score_moving_first": 0.5525,
+      "avg_ms": 24.7,
+      "max_ms": 932.7,
+      "forfeits": 0
+    },
+    "nn_score_8x128_s0_r1_mcts200": {
+      "games": 800,
+      "score": 0.4806,
+      "wins": 279,
+      "draws": 211,
+      "losses": 310,
+      "score_moving_first": 0.4938,
+      "avg_ms": 248.7,
+      "max_ms": 1112.4,
+      "forfeits": 0
+    },
+    "nn_ens3_score_8x128_mcts200": {
+      "games": 800,
+      "score": 0.505,
+      "wins": 298,
+      "draws": 212,
+      "losses": 290,
+      "score_moving_first": 0.52,
+      "avg_ms": 781.1,
+      "max_ms": 3417.8,
+      "forfeits": 0
+    },
+    "nn_distill_ens3_10x192_mcts200": {
+      "games": 800,
+      "score": 0.4919,
+      "wins": 300,
+      "draws": 187,
+      "losses": 313,
+      "score_moving_first": 0.5125,
+      "avg_ms": 536.2,
+      "max_ms": 2511.7,
+      "forfeits": 0
+    },
+    "nn_distill_ens3_12x128_mcts200": {
+      "games": 800,
+      "score": 0.4931,
+      "wins": 287,
+      "draws": 215,
+      "losses": 298,
+      "score_moving_first": 0.5112,
+      "avg_ms": 364.4,
+      "max_ms": 1538.3,
+      "forfeits": 0
+    }
+  },
+  "elo": {
+    "pons_perfect": {
+      "elo": 1883.0,
+      "lo": 1883.0,
+      "hi": 1883.0
+    },
+    "nn_score_8x128_s0_r1_mcts200": {
+      "elo": 1855.9,
+      "lo": 1847.8,
+      "hi": 1863.7
+    },
+    "nn_ens3_score_8x128_mcts200": {
+      "elo": 1869.4,
+      "lo": 1862.5,
+      "hi": 1876.4
+    },
+    "nn_distill_ens3_10x192_mcts200": {
+      "elo": 1862.1,
+      "lo": 1854.8,
+      "hi": 1868.9
+    },
+    "nn_distill_ens3_12x128_mcts200": {
+      "elo": 1862.8,
+      "lo": 1855.2,
+      "hi": 1870.0
+    }
+  },
+  "elo_anchor": "pons_perfect",
+  "elo_anchor_value": 1883.0,
+  "unrated": [],
+  "first_player_score": 0.518,
+  "games": 2000,
+  "decisive": 1490,
+  "forfeits": [],
+  "meta": {
+    "name": "big_o100",
+    "openings": [
+      "11",
+      "726",
+      "7335",
+      "51",
+      "6246",
+      "767",
+      "3545",
+      "171",
+      "434",
+      "525",
+      "22",
+      "23",
+      "25",
+      "3565",
+      "47",
+      "657",
+      "753",
+      "742",
+      "664",
+      "5243",
+      "557",
+      "644",
+      "565",
+      "4462",
+      "53",
+      "337",
+      "7555",
+      "6554",
+      "624",
+      "3651",
+      "617",
+      "61",
+      "56",
+      "2732",
+      "14",
+      "7113",
+      "226",
+      "1332",
+      "62",
+      "6145",
+      "72",
+      "566",
+      "1334",
+      "34",
+      "7561",
+      "747",
+      "6242",
+      "711",
+      "772",
+      "5744",
+      "3273",
+      "354",
+      "1652",
+      "1312",
+      "21",
+      "625",
+      "1226",
+      "131",
+      "2577",
+      "6336",
+      "421",
+      "6121",
+      "12",
+      "4267",
+      "451",
+      "5145",
+      "2167",
+      "315",
+      "633",
+      "113",
+      "7174",
+      "46",
+      "425",
+      "1131",
+      "361",
+      "15",
+      "464",
+      "642",
+      "1156",
+      "4334",
+      "457",
+      "667",
+      "476",
+      "422",
+      "535",
+      "666",
+      "1132",
+      "2741",
+      "1234",
+      "3425",
+      "125",
+      "2473",
+      "1754",
+      "2451",
+      "343",
+      "6466",
+      "6617",
+      "1345",
+      "4627",
+      "4214"
+    ],
+    "seed": 2,
+    "created": "2026-11-26T06:45:21",
+    "seconds": 0.0,
+    "workers": 14,
+    "threads_per_worker": 1,
+    "move_timeout": 10.0,
+    "game_timeout": 300.0,
+    "roster": null,
+    "elo_anchor": "pons_perfect:1883",
+    "scheduled": 2000,
+    "recorded": 2000,
+    "missing": 0,
+    "duplicates": 0,
+    "command": "/home/connor/projects/introAI/connect4/arena/tournament.py --bots pons_perfect --name big_o100 --openings 100 --seed 2 --summary-only --elo-anchor pons_perfect:1883 --add-nn nn:runs/score_8x128_s0_r1/best.npz:mcts:200 --add-nn nn:runs/score_8x128_s0_r1/best.npz+runs/score_8x128_s1_r1/best.npz+runs/score_8x128_s2_r1/best.npz:mcts:200 --add-nn nn:runs/distill_ens3_10x192/best.npz:mcts:200 --add-nn nn:runs/distill_ens3_12x128/best.npz:mcts:200",
+    "machine": {
+      "platform": "Linux-7.0.0-43-generic-x86_64-with-glibc2.39",
+      "python": "3.12.3",
+      "cpus": 16
+    }
+  },
+  "bot_info": {
+    "pons_perfect": {
+      "label": "Pons solver (perfect play)",
+      "group": "open source",
+      "author": "Pascal Pons",
+      "url": "https://github.com/PascalPons/connect4",
+      "commit": "d6ba50d",
+      "license": "AGPL-3.0",
+      "lang": "C++",
+      "algorithm": "Exact solver: negamax + alpha-beta on bitboards, transposition table, iterative null-window search, opening book. Never makes a mistake.",
+      "params": {}
+    },
+    "nn_score_8x128_s0_r1_mcts200": {
+      "label": "Our neural net (score_8x128_s0_r1, mcts200)",
+      "group": "ours",
+      "author": "Connor Thelen",
+      "url": "",
+      "license": "",
+      "lang": "Python / numpy",
+      "algorithm": "Our ResNet policy+value network + PUCT MCTS (200 simulations).",
+      "params": {
+        "model": "runs/score_8x128_s0_r1/best.npz"
+      }
+    },
+    "nn_ens3_score_8x128_mcts200": {
+      "label": "Ensemble of 3 nets (score_8x128_s0_r1, score_8x128_s1_r1, score_8x128_s2_r1; mcts200)",
+      "group": "ours",
+      "author": "Connor Thelen",
+      "url": "",
+      "license": "",
+      "lang": "Python / numpy",
+      "algorithm": "Our ResNet policy+value network + PUCT MCTS (200 simulations).",
+      "params": {
+        "model": "runs/score_8x128_s0_r1/best.npz+runs/score_8x128_s1_r1/best.npz+runs/score_8x128_s2_r1/best.npz"
+      }
+    },
+    "nn_distill_ens3_10x192_mcts200": {
+      "label": "Our neural net (distill_ens3_10x192, mcts200)",
+      "group": "ours",
+      "author": "Connor Thelen",
+      "url": "",
+      "license": "",
+      "lang": "Python / numpy",
+      "algorithm": "Our ResNet policy+value network + PUCT MCTS (200 simulations).",
+      "params": {
+        "model": "runs/distill_ens3_10x192/best.npz"
+      }
+    },
+    "nn_distill_ens3_12x128_mcts200": {
+      "label": "Our neural net (distill_ens3_12x128, mcts200)",
+      "group": "ours",
+      "author": "Connor Thelen",
+      "url": "",
+      "license": "",
+      "lang": "Python / numpy",
+      "algorithm": "Our ResNet policy+value network + PUCT MCTS (200 simulations).",
+      "params": {
+        "model": "runs/distill_ens3_12x128/best.npz"
+      }
+    }
+  }
+}

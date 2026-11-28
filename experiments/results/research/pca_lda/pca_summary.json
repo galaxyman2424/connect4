@@ -1,0 +1,173 @@
+{
+  "created": "2026-11-25T03:02:28",
+  "data": "nn_data/solver_300k.npz",
+  "size": "6x64",
+  "rows": [
+    {
+      "run": "pca_k0_6x64_s0",
+      "status": "ok",
+      "policy_optimal": 0.9203,
+      "policy_optimal_ci95": [
+        0.9101,
+        0.9295
+      ],
+      "policy_keeps_nl": 0.9634,
+      "value_acc": 0.908,
+      "nn_mcts50_optimal": 0.9317,
+      "nn_mcts200_optimal": 0.9397,
+      "tactics_policy": 0.9423,
+      "params": 502905,
+      "train_minutes": 2.5,
+      "k": 84,
+      "projection": false,
+      "seed": 0
+    },
+    {
+      "run": "pca_k8_6x64_s0",
+      "status": "ok",
+      "policy_optimal": 0.487,
+      "policy_optimal_ci95": [
+        0.4691,
+        0.5049
+      ],
+      "policy_keeps_nl": 0.6401,
+      "value_acc": 0.6753,
+      "nn_mcts50_optimal": 0.6917,
+      "nn_mcts200_optimal": 0.7523,
+      "tactics_policy": 0.3846,
+      "params": 502905,
+      "pca_k": 8,
+      "pca_explained_variance": 0.35357,
+      "train_minutes": 2.5,
+      "k": 8,
+      "projection": true,
+      "seed": 0
+    },
+    {
+      "run": "pca_k16_6x64_s0",
+      "status": "ok",
+      "policy_optimal": 0.6883,
+      "policy_optimal_ci95": [
+        0.6715,
+        0.7047
+      ],
+      "policy_keeps_nl": 0.8121,
+      "value_acc": 0.769,
+      "nn_mcts50_optimal": 0.8007,
+      "nn_mcts200_optimal": 0.828,
+      "tactics_policy": 0.7115,
+      "params": 502905,
+      "pca_k": 16,
+      "pca_explained_variance": 0.55952,
+      "train_minutes": 2.5,
+      "k": 16,
+      "projection": true,
+      "seed": 0
+    },
+    {
+      "run": "pca_k24_6x64_s0",
+      "status": "ok",
+      "policy_optimal": 0.8647,
+      "policy_optimal_ci95": [
+        0.852,
+        0.8764
+      ],
+      "policy_keeps_nl": 0.9325,
+      "value_acc": 0.8547,
+      "nn_mcts50_optimal": 0.892,
+      "nn_mcts200_optimal": 0.8993,
+      "tactics_policy": 0.9615,
+      "params": 502905,
+      "pca_k": 24,
+      "pca_explained_variance": 0.70452,
+      "train_minutes": 2.5,
+      "k": 24,
+      "projection": true,
+      "seed": 0
+    },
+    {
+      "run": "pca_k32_6x64_s0",
+      "status": "ok",
+      "policy_optimal": 0.902,
+      "policy_optimal_ci95": [
+        0.8908,
+        0.9121
+      ],
+      "policy_keeps_nl": 0.9545,
+      "value_acc": 0.888,
+      "nn_mcts50_optimal": 0.915,
+      "nn_mcts200_optimal": 0.9257,
+      "tactics_policy": 0.9423,
+      "params": 502905,
+      "pca_k": 32,
+      "pca_explained_variance": 0.80685,
+      "train_minutes": 2.5,
+      "k": 32,
+      "projection": true,
+      "seed": 0
+    },
+    {
+      "run": "pca_k48_6x64_s0",
+      "status": "ok",
+      "policy_optimal": 0.9217,
+      "policy_optimal_ci95": [
+        0.9115,
+        0.9308
+      ],
+      "policy_keeps_nl": 0.9667,
+      "value_acc": 0.903,
+      "nn_mcts50_optimal": 0.935,
+      "nn_mcts200_optimal": 0.9397,
+      "tactics_policy": 0.9423,
+      "params": 502905,
+      "pca_k": 48,
+      "pca_explained_variance": 0.91826,
+      "train_minutes": 2.5,
+      "k": 48,
+      "projection": true,
+      "seed": 0
+    },
+    {
+      "run": "pca_k64_6x64_s0",
+      "status": "ok",
+      "policy_optimal": 0.9267,
+      "policy_optimal_ci95": [
+        0.9168,
+        0.9355
+      ],
+      "policy_keeps_nl": 0.9616,
+      "value_acc": 0.908,
+      "nn_mcts50_optimal": 0.94,
+      "nn_mcts200_optimal": 0.9433,
+      "tactics_policy": 0.9423,
+      "params": 502905,
+      "pca_k": 64,
+      "pca_explained_variance": 0.97199,
+      "train_minutes": 2.5,
+      "k": 64,
+      "projection": true,
+      "seed": 0
+    },
+    {
+      "run": "pca_k84_6x64_s0",
+      "status": "ok",
+      "policy_optimal": 0.923,
+      "policy_optimal_ci95": [
+        0.9129,
+        0.932
+      ],
+      "policy_keeps_nl": 0.97,
+      "value_acc": 0.9043,
+      "nn_mcts50_optimal": 0.935,
+      "nn_mcts200_optimal": 0.9393,
+      "tactics_policy": 0.9808,
+      "params": 502905,
+      "pca_k": 84,
+      "pca_explained_variance": 1.0,
+      "train_minutes": 2.5,
+      "k": 84,
+      "projection": true,
+      "seed": 0
+    }
+  ]
+}

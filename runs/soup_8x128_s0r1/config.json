@@ -1,0 +1,27 @@
+{
+  "phase": "soup",
+  "args": {
+    "runs": [
+      "soup_8x128_s0r1_a",
+      "soup_8x128_s0r1_b",
+      "soup_8x128_s0r1_c"
+    ],
+    "out": "soup_8x128_s0r1"
+  },
+  "model": {
+    "blocks": 8,
+    "channels": 128,
+    "policy_channels": 2,
+    "value_channels": 4,
+    "value_hidden": 64,
+    "score_head": true,
+    "score_channels": 8,
+    "score_hidden": 128
+  },
+  "member_distance_to_soup": {
+    "soup_8x128_s0r1_a": 0.00586,
+    "soup_8x128_s0r1_b": 0.00614,
+    "soup_8x128_s0r1_c": 0.006
+  },
+  "play_meta_from": "soup_8x128_s0r1_a"
+}

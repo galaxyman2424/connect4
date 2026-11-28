@@ -1,0 +1,44 @@
+{
+  "created": "2026-11-25T03:03:47",
+  "data": "nn_data/solver_300k.npz",
+  "label": "outcome",
+  "features": "cells+hand",
+  "select": "uncertain",
+  "frac": 0.2,
+  "lda_train_accuracy": 0.7366,
+  "focus_file": "nn_data/lda_focus.npz",
+  "control_file": "nn_data/lda_focus_control.npz",
+  "all": {
+    "positions": 300000,
+    "class_share": {
+      "win": 0.6184,
+      "draw": 0.068,
+      "loss": 0.3136
+    },
+    "mean_ply": 16.96,
+    "lda_accuracy_on_subset": 0.7366,
+    "mean_margin": 0.5223
+  },
+  "focus": {
+    "positions": 60000,
+    "class_share": {
+      "win": 0.3908,
+      "draw": 0.099,
+      "loss": 0.5101
+    },
+    "mean_ply": 16.93,
+    "lda_accuracy_on_subset": 0.4943,
+    "mean_margin": 0.1173
+  },
+  "control": {
+    "positions": 60000,
+    "class_share": {
+      "win": 0.6191,
+      "draw": 0.0674,
+      "loss": 0.3135
+    },
+    "mean_ply": 16.95,
+    "lda_accuracy_on_subset": 0.7359,
+    "mean_margin": 0.5227
+  }
+}

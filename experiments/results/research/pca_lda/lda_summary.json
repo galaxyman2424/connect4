@@ -1,0 +1,67 @@
+{
+  "created": "2026-11-25T03:12:57",
+  "focus": "nn_data/lda_focus.npz",
+  "rows": [
+    {
+      "run": "lda_base_6x64_s0",
+      "status": "ok",
+      "policy_optimal": 0.9203,
+      "policy_optimal_ci95": [
+        0.9101,
+        0.9295
+      ],
+      "policy_keeps_nl": 0.9634,
+      "value_acc": 0.908,
+      "nn_mcts50_optimal": 0.9317,
+      "nn_mcts200_optimal": 0.9397,
+      "tactics_policy": 0.9423,
+      "params": 502905,
+      "train_minutes": 2.5,
+      "role": "baseline"
+    },
+    {
+      "run": "lda_lda_focus_w2_6x64_s0",
+      "status": "ok",
+      "policy_optimal": 0.9253,
+      "policy_optimal_ci95": [
+        0.9154,
+        0.9342
+      ],
+      "policy_keeps_nl": 0.9681,
+      "value_acc": 0.9033,
+      "nn_mcts50_optimal": 0.9377,
+      "nn_mcts200_optimal": 0.941,
+      "tactics_policy": 0.9423,
+      "params": 502905,
+      "train_minutes": 2.5,
+      "role": "lda_focus"
+    },
+    {
+      "run": "lda_lda_focus_control_w2_6x64_s0",
+      "status": "ok",
+      "policy_optimal": 0.9203,
+      "policy_optimal_ci95": [
+        0.9101,
+        0.9295
+      ],
+      "policy_keeps_nl": 0.9663,
+      "value_acc": 0.907,
+      "nn_mcts50_optimal": 0.9343,
+      "nn_mcts200_optimal": 0.9387,
+      "tactics_policy": 0.9615,
+      "params": 502905,
+      "train_minutes": 2.5,
+      "role": "random_control"
+    }
+  ],
+  "focus_vs_control": {
+    "only_a": 81,
+    "only_b": 66,
+    "diff": 0.005,
+    "diff_ci95": [
+      -0.003,
+      0.013
+    ],
+    "mcnemar_p": 0.24813
+  }
+}

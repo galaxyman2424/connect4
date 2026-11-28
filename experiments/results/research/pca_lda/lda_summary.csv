@@ -1,0 +1,4 @@
+run,status,policy_optimal,policy_optimal_ci95,policy_keeps_nl,value_acc,nn_mcts50_optimal,nn_mcts200_optimal,tactics_policy,params,train_minutes,role
+lda_base_6x64_s0,ok,0.9203,"[0.9101, 0.9295]",0.9634,0.908,0.9317,0.9397,0.9423,502905,2.5,baseline
+lda_lda_focus_w2_6x64_s0,ok,0.9253,"[0.9154, 0.9342]",0.9681,0.9033,0.9377,0.941,0.9423,502905,2.5,lda_focus
+lda_lda_focus_control_w2_6x64_s0,ok,0.9203,"[0.9101, 0.9295]",0.9663,0.907,0.9343,0.9387,0.9615,502905,2.5,random_control

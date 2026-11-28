@@ -1,0 +1,103 @@
+{
+  "device": "cuda:0",
+  "gpu": "NVIDIA GeForce RTX 3050",
+  "torch": "2.14.1+cu130",
+  "results": [
+    {
+      "speed": "off+sync",
+      "batch": 1024,
+      "steps": 200,
+      "sec": 15.19,
+      "positions_per_sec": 13483,
+      "peak_mib": 491
+    },
+    {
+      "speed": "off+sync",
+      "batch": 2048,
+      "steps": 200,
+      "sec": 29.5,
+      "positions_per_sec": 13887,
+      "peak_mib": 872
+    },
+    {
+      "speed": "off+sync",
+      "batch": 4096,
+      "steps": 200,
+      "sec": 58.3,
+      "positions_per_sec": 14051,
+      "peak_mib": 1647
+    },
+    {
+      "speed": "off",
+      "batch": 1024,
+      "steps": 200,
+      "sec": 15.09,
+      "positions_per_sec": 13570,
+      "peak_mib": 493
+    },
+    {
+      "speed": "off",
+      "batch": 2048,
+      "steps": 200,
+      "sec": 29.45,
+      "positions_per_sec": 13907,
+      "peak_mib": 872
+    },
+    {
+      "speed": "off",
+      "batch": 4096,
+      "steps": 200,
+      "sec": 58.28,
+      "positions_per_sec": 14055,
+      "peak_mib": 1647
+    },
+    {
+      "speed": "safe",
+      "batch": 1024,
+      "steps": 200,
+      "sec": 14.42,
+      "positions_per_sec": 14201,
+      "peak_mib": 596
+    },
+    {
+      "speed": "safe",
+      "batch": 2048,
+      "steps": 200,
+      "sec": 28.42,
+      "positions_per_sec": 14414,
+      "peak_mib": 1098
+    },
+    {
+      "speed": "safe",
+      "batch": 4096,
+      "steps": 200,
+      "sec": 55.95,
+      "positions_per_sec": 14643,
+      "peak_mib": 2119
+    },
+    {
+      "speed": "max",
+      "batch": 1024,
+      "steps": 200,
+      "sec": 10.01,
+      "positions_per_sec": 20462,
+      "peak_mib": 634
+    },
+    {
+      "speed": "max",
+      "batch": 2048,
+      "steps": 200,
+      "sec": 19.37,
+      "positions_per_sec": 21141,
+      "peak_mib": 1237
+    },
+    {
+      "speed": "max",
+      "batch": 4096,
+      "steps": 200,
+      "sec": 37.94,
+      "positions_per_sec": 21594,
+      "peak_mib": 2330
+    }
+  ]
+}
