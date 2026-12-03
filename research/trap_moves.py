@@ -317,12 +317,16 @@ def main():
     ap.add_argument("--run", default="big_o100")
     ap.add_argument("--min-ply", type=int, default=0, help="skip earlier plies (they are slow to solve)")
     ap.add_argument("--max-games", type=int, default=0)
+    ap.add_argument("--vs", default=None, metavar="BOT",
+                    help="only games involving this bot (for a gauntlet whose games.csv also holds reused games)")
     ap.add_argument("--workers", type=int, default=max(1, (os.cpu_count() or 2) - 2))
     ap.add_argument("--cache", default=CACHE)
     ap.add_argument("--examples", type=int, default=10)
     a = ap.parse_args()
 
     games = [g for g in load_games(os.path.join(ARENA, a.run, "games.csv")) if not g["forfeit"]]
+    if a.vs:
+        games = [g for g in games if a.vs in (g["a"], g["b"])]
     if a.max_games:
         games = games[:a.max_games]
     log("%s: %d games" % (a.run, len(games)))
@@ -334,7 +338,7 @@ def main():
     res = analyse(games, cache, a.min_ply, a.examples)
     res.update({"run": a.run, "games": len(games), "min_ply": a.min_ply, "solver": [st1, st2]})
     os.makedirs(OUTDIR, exist_ok=True)
-    out = os.path.join(OUTDIR, "trap_moves_%s.json" % a.run)
+    out = os.path.join(OUTDIR, "trap_moves_%s%s.json" % (a.run, "_vs_" + a.vs if a.vs else ""))
     with open(out, "w", encoding="utf-8") as f:
         json.dump(res, f, indent=2)
     report(res)
