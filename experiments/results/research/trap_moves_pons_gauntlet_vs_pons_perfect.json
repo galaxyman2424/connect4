@@ -1,0 +1,3200 @@
+{
+  "bots": {
+    "bruneton_az": {
+      "own_error_rate": 0.0816,
+      "turns_not_lost": 1201,
+      "score_by_start": {
+        "won": {
+          "games": 76,
+          "score": 0.5
+        },
+        "drawn": {
+          "games": 48,
+          "score": 0.1042
+        },
+        "lost": {
+          "games": 76,
+          "score": 0.0
+        }
+      },
+      "drawn": {
+        "moves": 512,
+        "mean_opp_safe_replies": 2.0918,
+        "left_opponent": {
+          "quiet_only": 0.3945,
+          "tactical_only": 0.0898,
+          "two_safe": 0.2266,
+          "three_plus": 0.2891
+        },
+        "choice_mattered": 230,
+        "trap_choice_rate": 0.4087,
+        "fewer_replies_than_alternatives": 0.2291,
+        "opp_error_rate": 0.0,
+        "opp_error_rate_by_bucket": {
+          "quiet_only": 0.0,
+          "tactical_only": 0.0,
+          "two_safe": 0.0,
+          "three_plus": 0.0
+        },
+        "gifts": {}
+      },
+      "lost": {
+        "moves": 1403,
+        "mean_opp_safe_replies": 2.4982,
+        "left_opponent": {
+          "quiet_only": 0.2495,
+          "tactical_only": 0.1611,
+          "two_safe": 0.191,
+          "three_plus": 0.3984
+        },
+        "choice_mattered": 1246,
+        "trap_choice_rate": 0.4839,
+        "fewer_replies_than_alternatives": 0.8495,
+        "opp_error_rate": 0.0,
+        "opp_error_rate_by_bucket": {
+          "quiet_only": 0.0,
+          "tactical_only": 0.0,
+          "two_safe": 0.0,
+          "three_plus": 0.0
+        },
+        "gifts": {}
+      }
+    },
+    "nn_az_6x64_mcts200": {
+      "own_error_rate": 0.0376,
+      "turns_not_lost": 4838,
+      "score_by_start": {
+        "won": {
+          "games": 233,
+          "score": 0.7489
+        },
+        "drawn": {
+          "games": 134,
+          "score": 0.1903
+        },
+        "lost": {
+          "games": 233,
+          "score": 0.0
+        }
+      },
+      "drawn": {
+        "moves": 1744,
+        "mean_opp_safe_replies": 1.8354,
+        "left_opponent": {
+          "quiet_only": 0.4266,
+          "tactical_only": 0.1462,
+          "two_safe": 0.2018,
+          "three_plus": 0.2253
+        },
+        "choice_mattered": 786,
+        "trap_choice_rate": 0.5598,
+        "fewer_replies_than_alternatives": 0.4845,
+        "opp_error_rate": 0.0,
+        "opp_error_rate_by_bucket": {
+          "quiet_only": 0.0,
+          "tactical_only": 0.0,
+          "two_safe": 0.0,
+          "three_plus": 0.0
+        },
+        "gifts": {}
+      },
+      "lost": {
+        "moves": 3742,
+        "mean_opp_safe_replies": 2.2892,
+        "left_opponent": {
+          "quiet_only": 0.2966,
+          "tactical_only": 0.1515,
+          "two_safe": 0.2125,
+          "three_plus": 0.3394
+        },
+        "choice_mattered": 3354,
+        "trap_choice_rate": 0.5307,
+        "fewer_replies_than_alternatives": 1.1132,
+        "opp_error_rate": 0.0,
+        "opp_error_rate_by_bucket": {
+          "quiet_only": 0.0,
+          "tactical_only": 0.0,
+          "two_safe": 0.0,
+          "three_plus": 0.0
+        },
+        "gifts": {}
+      }
+    },
+    "nn_distill_az_2x32_policy": {
+      "own_error_rate": 0.0822,
+      "turns_not_lost": 1229,
+      "score_by_start": {
+        "won": {
+          "games": 76,
+          "score": 0.4408
+        },
+        "drawn": {
+          "games": 48,
+          "score": 0.1354
+        },
+        "lost": {
+          "games": 76,
+          "score": 0.0
+        }
+      },
+      "drawn": {
+        "moves": 572,
+        "mean_opp_safe_replies": 1.8566,
+        "left_opponent": {
+          "quiet_only": 0.3986,
+          "tactical_only": 0.1818,
+          "two_safe": 0.1853,
+          "three_plus": 0.2343
+        },
+        "choice_mattered": 266,
+        "trap_choice_rate": 0.5789,
+        "fewer_replies_than_alternatives": 0.5726,
+        "opp_error_rate": 0.0,
+        "opp_error_rate_by_bucket": {
+          "quiet_only": 0.0,
+          "tactical_only": 0.0,
+          "two_safe": 0.0,
+          "three_plus": 0.0
+        },
+        "gifts": {}
+      },
+      "lost": {
+        "moves": 1332,
+        "mean_opp_safe_replies": 2.3108,
+        "left_opponent": {
+          "quiet_only": 0.2598,
+          "tactical_only": 0.1764,
+          "two_safe": 0.2245,
+          "three_plus": 0.3393
+        },
+        "choice_mattered": 1191,
+        "trap_choice_rate": 0.5466,
+        "fewer_replies_than_alternatives": 1.2152,
+        "opp_error_rate": 0.0,
+        "opp_error_rate_by_bucket": {
+          "quiet_only": 0.0,
+          "tactical_only": 0.0,
+          "two_safe": 0.0,
+          "three_plus": 0.0
+        },
+        "gifts": {}
+      }
+    },
+    "nn_distill_ens3_10x192_mcts200": {
+      "own_error_rate": 0.0047,
+      "turns_not_lost": 6419,
+      "score_by_start": {
+        "won": {
+          "games": 233,
+          "score": 0.9528
+        },
+        "drawn": {
+          "games": 134,
+          "score": 0.4664
+        },
+        "lost": {
+          "games": 233,
+          "score": 0.0
+        }
+      },
+      "drawn": {
+        "moves": 2630,
+        "mean_opp_safe_replies": 1.8513,
+        "left_opponent": {
+          "quiet_only": 0.3909,
+          "tactical_only": 0.1844,
+          "two_safe": 0.1996,
+          "three_plus": 0.2251
+        },
+        "choice_mattered": 1140,
+        "trap_choice_rate": 0.6061,
+        "fewer_replies_than_alternatives": 0.6689,
+        "opp_error_rate": 0.0,
+        "opp_error_rate_by_bucket": {
+          "quiet_only": 0.0,
+          "tactical_only": 0.0,
+          "two_safe": 0.0,
+          "three_plus": 0.0
+        },
+        "gifts": {}
+      },
+      "lost": {
+        "moves": 3746,
+        "mean_opp_safe_replies": 2.2181,
+        "left_opponent": {
+          "quiet_only": 0.3171,
+          "tactical_only": 0.1615,
+          "two_safe": 0.1991,
+          "three_plus": 0.3222
+        },
+        "choice_mattered": 3212,
+        "trap_choice_rate": 0.5766,
+        "fewer_replies_than_alternatives": 1.1259,
+        "opp_error_rate": 0.0,
+        "opp_error_rate_by_bucket": {
+          "quiet_only": 0.0,
+          "tactical_only": 0.0,
+          "two_safe": 0.0,
+          "three_plus": 0.0
+        },
+        "gifts": {}
+      }
+    },
+    "nn_distill_ens3_12x128_mcts200": {
+      "own_error_rate": 0.0053,
+      "turns_not_lost": 6429,
+      "score_by_start": {
+        "won": {
+          "games": 233,
+          "score": 0.9442
+        },
+        "drawn": {
+          "games": 134,
+          "score": 0.4701
+        },
+        "lost": {
+          "games": 233,
+          "score": 0.0
+        }
+      },
+      "drawn": {
+        "moves": 2722,
+        "mean_opp_safe_replies": 1.9063,
+        "left_opponent": {
+          "quiet_only": 0.3758,
+          "tactical_only": 0.1701,
+          "two_safe": 0.2142,
+          "three_plus": 0.2399
+        },
+        "choice_mattered": 1183,
+        "trap_choice_rate": 0.5342,
+        "fewer_replies_than_alternatives": 0.4423,
+        "opp_error_rate": 0.0,
+        "opp_error_rate_by_bucket": {
+          "quiet_only": 0.0,
+          "tactical_only": 0.0,
+          "two_safe": 0.0,
+          "three_plus": 0.0
+        },
+        "gifts": {}
+      },
+      "lost": {
+        "moves": 3683,
+        "mean_opp_safe_replies": 2.2332,
+        "left_opponent": {
+          "quiet_only": 0.3036,
+          "tactical_only": 0.164,
+          "two_safe": 0.2129,
+          "three_plus": 0.3196
+        },
+        "choice_mattered": 3190,
+        "trap_choice_rate": 0.5696,
+        "fewer_replies_than_alternatives": 1.105,
+        "opp_error_rate": 0.0,
+        "opp_error_rate_by_bucket": {
+          "quiet_only": 0.0,
+          "tactical_only": 0.0,
+          "two_safe": 0.0,
+          "three_plus": 0.0
+        },
+        "gifts": {}
+      }
+    },
+    "nn_ens3_distill_ens3_10x192_mcts200": {
+      "own_error_rate": 0.0042,
+      "turns_not_lost": 240,
+      "score_by_start": {
+        "won": {
+          "games": 22,
+          "score": 1.0
+        },
+        "drawn": {
+          "games": 5,
+          "score": 0.4
+        },
+        "lost": {
+          "games": 24,
+          "score": 0.0
+        }
+      },
+      "drawn": {
+        "moves": 78,
+        "mean_opp_safe_replies": 1.9872,
+        "left_opponent": {
+          "quiet_only": 0.3974,
+          "tactical_only": 0.1154,
+          "two_safe": 0.2949,
+          "three_plus": 0.1923
+        },
+        "choice_mattered": 35,
+        "trap_choice_rate": 0.5429,
+        "fewer_replies_than_alternatives": 0.599,
+        "opp_error_rate": 0.0,
+        "opp_error_rate_by_bucket": {
+          "quiet_only": 0.0,
+          "tactical_only": 0.0,
+          "two_safe": 0.0,
+          "three_plus": 0.0
+        },
+        "gifts": {}
+      },
+      "lost": {
+        "moves": 170,
+        "mean_opp_safe_replies": 2.5294,
+        "left_opponent": {
+          "quiet_only": 0.2941,
+          "tactical_only": 0.1353,
+          "two_safe": 0.1882,
+          "three_plus": 0.3824
+        },
+        "choice_mattered": 146,
+        "trap_choice_rate": 0.5753,
+        "fewer_replies_than_alternatives": 1.0789,
+        "opp_error_rate": 0.0,
+        "opp_error_rate_by_bucket": {
+          "quiet_only": 0.0,
+          "tactical_only": 0.0,
+          "two_safe": 0.0,
+          "three_plus": 0.0
+        },
+        "gifts": {}
+      }
+    },
+    "nn_ens3_distill_ens3_12x128_mcts200": {
+      "own_error_rate": 0.005,
+      "turns_not_lost": 6031,
+      "score_by_start": {
+        "won": {
+          "games": 212,
+          "score": 0.9434
+        },
+        "drawn": {
+          "games": 130,
+          "score": 0.4769
+        },
+        "lost": {
+          "games": 220,
+          "score": 0.0
+        }
+      },
+      "drawn": {
+        "moves": 2672,
+        "mean_opp_safe_replies": 1.8694,
+        "left_opponent": {
+          "quiet_only": 0.3997,
+          "tactical_only": 0.1707,
+          "two_safe": 0.2043,
+          "three_plus": 0.2253
+        },
+        "choice_mattered": 1199,
+        "trap_choice_rate": 0.5905,
+        "fewer_replies_than_alternatives": 0.5768,
+        "opp_error_rate": 0.0,
+        "opp_error_rate_by_bucket": {
+          "quiet_only": 0.0,
+          "tactical_only": 0.0,
+          "two_safe": 0.0,
+          "three_plus": 0.0
+        },
+        "gifts": {}
+      },
+      "lost": {
+        "moves": 3427,
+        "mean_opp_safe_replies": 2.2501,
+        "left_opponent": {
+          "quiet_only": 0.3096,
+          "tactical_only": 0.1608,
+          "two_safe": 0.2005,
+          "three_plus": 0.3292
+        },
+        "choice_mattered": 2925,
+        "trap_choice_rate": 0.5744,
+        "fewer_replies_than_alternatives": 1.1475,
+        "opp_error_rate": 0.0,
+        "opp_error_rate_by_bucket": {
+          "quiet_only": 0.0,
+          "tactical_only": 0.0,
+          "two_safe": 0.0,
+          "three_plus": 0.0
+        },
+        "gifts": {}
+      }
+    },
+    "nn_ens3_score_8x128_mcts200": {
+      "own_error_rate": 0.0053,
+      "turns_not_lost": 6394,
+      "score_by_start": {
+        "won": {
+          "games": 233,
+          "score": 0.9549
+        },
+        "drawn": {
+          "games": 134,
+          "score": 0.4515
+        },
+        "lost": {
+          "games": 233,
+          "score": 0.0
+        }
+      },
+      "drawn": {
+        "moves": 2621,
+        "mean_opp_safe_replies": 1.8184,
+        "left_opponent": {
+          "quiet_only": 0.4151,
+          "tactical_only": 0.1629,
+          "two_safe": 0.2064,
+          "three_plus": 0.2156
+        },
+        "choice_mattered": 1103,
+        "trap_choice_rate": 0.582,
+        "fewer_replies_than_alternatives": 0.5159,
+        "opp_error_rate": 0.0,
+        "opp_error_rate_by_bucket": {
+          "quiet_only": 0.0,
+          "tactical_only": 0.0,
+          "two_safe": 0.0,
+          "three_plus": 0.0
+        },
+        "gifts": {}
+      },
+      "lost": {
+        "moves": 3680,
+        "mean_opp_safe_replies": 2.1707,
+        "left_opponent": {
+          "quiet_only": 0.3255,
+          "tactical_only": 0.1641,
+          "two_safe": 0.2054,
+          "three_plus": 0.3049
+        },
+        "choice_mattered": 3148,
+        "trap_choice_rate": 0.5874,
+        "fewer_replies_than_alternatives": 1.1412,
+        "opp_error_rate": 0.0,
+        "opp_error_rate_by_bucket": {
+          "quiet_only": 0.0,
+          "tactical_only": 0.0,
+          "two_safe": 0.0,
+          "three_plus": 0.0
+        },
+        "gifts": {}
+      }
+    },
+    "nn_ens3_score_8x128_policy": {
+      "own_error_rate": 0.031,
+      "turns_not_lost": 1708,
+      "score_by_start": {
+        "won": {
+          "games": 76,
+          "score": 0.7171
+        },
+        "drawn": {
+          "games": 48,
+          "score": 0.2812
+        },
+        "lost": {
+          "games": 76,
+          "score": 0.0
+        }
+      },
+      "drawn": {
+        "moves": 716,
+        "mean_opp_safe_replies": 1.9106,
+        "left_opponent": {
+          "quiet_only": 0.3925,
+          "tactical_only": 0.1746,
+          "two_safe": 0.1927,
+          "three_plus": 0.2402
+        },
+        "choice_mattered": 300,
+        "trap_choice_rate": 0.62,
+        "fewer_replies_than_alternatives": 0.8047,
+        "opp_error_rate": 0.0,
+        "opp_error_rate_by_bucket": {
+          "quiet_only": 0.0,
+          "tactical_only": 0.0,
+          "two_safe": 0.0,
+          "three_plus": 0.0
+        },
+        "gifts": {}
+      },
+      "lost": {
+        "moves": 1612,
+        "mean_opp_safe_replies": 2.1067,
+        "left_opponent": {
+          "quiet_only": 0.3244,
+          "tactical_only": 0.178,
+          "two_safe": 0.2066,
+          "three_plus": 0.2909
+        },
+        "choice_mattered": 1328,
+        "trap_choice_rate": 0.5761,
+        "fewer_replies_than_alternatives": 1.0933,
+        "opp_error_rate": 0.0,
+        "opp_error_rate_by_bucket": {
+          "quiet_only": 0.0,
+          "tactical_only": 0.0,
+          "two_safe": 0.0,
+          "three_plus": 0.0
+        },
+        "gifts": {}
+      }
+    },
+    "nn_ppo_6x64_mcts200": {
+      "own_error_rate": 0.084,
+      "turns_not_lost": 1238,
+      "score_by_start": {
+        "won": {
+          "games": 76,
+          "score": 0.4737
+        },
+        "drawn": {
+          "games": 48,
+          "score": 0.1042
+        },
+        "lost": {
+          "games": 76,
+          "score": 0.0
+        }
+      },
+      "drawn": {
+        "moves": 611,
+        "mean_opp_safe_replies": 1.8723,
+        "left_opponent": {
+          "quiet_only": 0.4484,
+          "tactical_only": 0.1047,
+          "two_safe": 0.2259,
+          "three_plus": 0.2209
+        },
+        "choice_mattered": 300,
+        "trap_choice_rate": 0.5833,
+        "fewer_replies_than_alternatives": 0.7271,
+        "opp_error_rate": 0.0,
+        "opp_error_rate_by_bucket": {
+          "quiet_only": 0.0,
+          "tactical_only": 0.0,
+          "two_safe": 0.0,
+          "three_plus": 0.0
+        },
+        "gifts": {}
+      },
+      "lost": {
+        "moves": 1317,
+        "mean_opp_safe_replies": 2.6401,
+        "left_opponent": {
+          "quiet_only": 0.2323,
+          "tactical_only": 0.1245,
+          "two_safe": 0.224,
+          "three_plus": 0.4191
+        },
+        "choice_mattered": 1197,
+        "trap_choice_rate": 0.4553,
+        "fewer_replies_than_alternatives": 0.8009,
+        "opp_error_rate": 0.0,
+        "opp_error_rate_by_bucket": {
+          "quiet_only": 0.0,
+          "tactical_only": 0.0,
+          "two_safe": 0.0,
+          "three_plus": 0.0
+        },
+        "gifts": {}
+      }
+    },
+    "nn_ppo_from_sup_policy": {
+      "own_error_rate": 0.0836,
+      "turns_not_lost": 1256,
+      "score_by_start": {
+        "won": {
+          "games": 76,
+          "score": 0.4474
+        },
+        "drawn": {
+          "games": 48,
+          "score": 0.1458
+        },
+        "lost": {
+          "games": 76,
+          "score": 0.0
+        }
+      },
+      "drawn": {
+        "moves": 597,
+        "mean_opp_safe_replies": 1.8961,
+        "left_opponent": {
+          "quiet_only": 0.4121,
+          "tactical_only": 0.1675,
+          "two_safe": 0.1692,
+          "three_plus": 0.2513
+        },
+        "choice_mattered": 275,
+        "trap_choice_rate": 0.5418,
+        "fewer_replies_than_alternatives": 0.4653,
+        "opp_error_rate": 0.0,
+        "opp_error_rate_by_bucket": {
+          "quiet_only": 0.0,
+          "tactical_only": 0.0,
+          "two_safe": 0.0,
+          "three_plus": 0.0
+        },
+        "gifts": {}
+      },
+      "lost": {
+        "moves": 1586,
+        "mean_opp_safe_replies": 2.4231,
+        "left_opponent": {
+          "quiet_only": 0.2503,
+          "tactical_only": 0.1715,
+          "two_safe": 0.2062,
+          "three_plus": 0.372
+        },
+        "choice_mattered": 1373,
+        "trap_choice_rate": 0.4843,
+        "fewer_replies_than_alternatives": 0.9545,
+        "opp_error_rate": 0.0,
+        "opp_error_rate_by_bucket": {
+          "quiet_only": 0.0,
+          "tactical_only": 0.0,
+          "two_safe": 0.0,
+          "three_plus": 0.0
+        },
+        "gifts": {}
+      }
+    },
+    "nn_score_8x128_s0_r1_hybrid16_mcts200": {
+      "own_error_rate": 0.0041,
+      "turns_not_lost": 6409,
+      "score_by_start": {
+        "won": {
+          "games": 233,
+          "score": 0.9571
+        },
+        "drawn": {
+          "games": 134,
+          "score": 0.4701
+        },
+        "lost": {
+          "games": 233,
+          "score": 0.0
+        }
+      },
+      "drawn": {
+        "moves": 2590,
+        "mean_opp_safe_replies": 2.0027,
+        "left_opponent": {
+          "quiet_only": 0.3799,
+          "tactical_only": 0.1409,
+          "two_safe": 0.2112,
+          "three_plus": 0.268
+        },
+        "choice_mattered": 1008,
+        "trap_choice_rate": 0.5843,
+        "fewer_replies_than_alternatives": 0.4648,
+        "opp_error_rate": 0.0,
+        "opp_error_rate_by_bucket": {
+          "quiet_only": 0.0,
+          "tactical_only": 0.0,
+          "two_safe": 0.0,
+          "three_plus": 0.0
+        },
+        "gifts": {}
+      },
+      "lost": {
+        "moves": 3788,
+        "mean_opp_safe_replies": 2.2922,
+        "left_opponent": {
+          "quiet_only": 0.2975,
+          "tactical_only": 0.156,
+          "two_safe": 0.2051,
+          "three_plus": 0.3413
+        },
+        "choice_mattered": 3139,
+        "trap_choice_rate": 0.5419,
+        "fewer_replies_than_alternatives": 1.0692,
+        "opp_error_rate": 0.0,
+        "opp_error_rate_by_bucket": {
+          "quiet_only": 0.0,
+          "tactical_only": 0.0,
+          "two_safe": 0.0,
+          "three_plus": 0.0
+        },
+        "gifts": {}
+      }
+    },
+    "nn_score_8x128_s0_r1_mcts200": {
+      "own_error_rate": 0.0061,
+      "turns_not_lost": 6349,
+      "score_by_start": {
+        "won": {
+          "games": 233,
+          "score": 0.927
+        },
+        "drawn": {
+          "games": 134,
+          "score": 0.4664
+        },
+        "lost": {
+          "games": 233,
+          "score": 0.0
+        }
+      },
+      "drawn": {
+        "moves": 2609,
+        "mean_opp_safe_replies": 1.8846,
+        "left_opponent": {
+          "quiet_only": 0.3936,
+          "tactical_only": 0.1667,
+          "two_safe": 0.2058,
+          "three_plus": 0.2338
+        },
+        "choice_mattered": 1093,
+        "trap_choice_rate": 0.559,
+        "fewer_replies_than_alternatives": 0.4781,
+        "opp_error_rate": 0.0,
+        "opp_error_rate_by_bucket": {
+          "quiet_only": 0.0,
+          "tactical_only": 0.0,
+          "two_safe": 0.0,
+          "three_plus": 0.0
+        },
+        "gifts": {}
+      },
+      "lost": {
+        "moves": 3754,
+        "mean_opp_safe_replies": 2.2307,
+        "left_opponent": {
+          "quiet_only": 0.3146,
+          "tactical_only": 0.1625,
+          "two_safe": 0.2083,
+          "three_plus": 0.3146
+        },
+        "choice_mattered": 3181,
+        "trap_choice_rate": 0.575,
+        "fewer_replies_than_alternatives": 1.0781,
+        "opp_error_rate": 0.0,
+        "opp_error_rate_by_bucket": {
+          "quiet_only": 0.0,
+          "tactical_only": 0.0,
+          "two_safe": 0.0,
+          "three_plus": 0.0
+        },
+        "gifts": {}
+      }
+    },
+    "nn_sup_6x64_mcts200": {
+      "own_error_rate": 0.035,
+      "turns_not_lost": 5004,
+      "score_by_start": {
+        "won": {
+          "games": 233,
+          "score": 0.7382
+        },
+        "drawn": {
+          "games": 134,
+          "score": 0.2201
+        },
+        "lost": {
+          "games": 233,
+          "score": 0.0
+        }
+      },
+      "drawn": {
+        "moves": 1917,
+        "mean_opp_safe_replies": 1.7788,
+        "left_opponent": {
+          "quiet_only": 0.4225,
+          "tactical_only": 0.1852,
+          "two_safe": 0.1888,
+          "three_plus": 0.2034
+        },
+        "choice_mattered": 884,
+        "trap_choice_rate": 0.5566,
+        "fewer_replies_than_alternatives": 0.4934,
+        "opp_error_rate": 0.0,
+        "opp_error_rate_by_bucket": {
+          "quiet_only": 0.0,
+          "tactical_only": 0.0,
+          "two_safe": 0.0,
+          "three_plus": 0.0
+        },
+        "gifts": {}
+      },
+      "lost": {
+        "moves": 4616,
+        "mean_opp_safe_replies": 2.1321,
+        "left_opponent": {
+          "quiet_only": 0.3137,
+          "tactical_only": 0.1714,
+          "two_safe": 0.2225,
+          "three_plus": 0.2925
+        },
+        "choice_mattered": 3866,
+        "trap_choice_rate": 0.5313,
+        "fewer_replies_than_alternatives": 0.9073,
+        "opp_error_rate": 0.0,
+        "opp_error_rate_by_bucket": {
+          "quiet_only": 0.0,
+          "tactical_only": 0.0,
+          "two_safe": 0.0,
+          "three_plus": 0.0
+        },
+        "gifts": {}
+      }
+    },
+    "pons_perfect": {
+      "own_error_rate": 0.0,
+      "turns_not_lost": 63904,
+      "score_by_start": {
+        "won": {
+          "games": 2255,
+          "score": 1.0
+        },
+        "drawn": {
+          "games": 1313,
+          "score": 0.6439
+        },
+        "lost": {
+          "games": 2245,
+          "score": 0.1679
+        }
+      },
+      "drawn": {
+        "moves": 23102,
+        "mean_opp_safe_replies": 2.4192,
+        "left_opponent": {
+          "quiet_only": 0.2753,
+          "tactical_only": 0.1324,
+          "two_safe": 0.2003,
+          "three_plus": 0.392
+        },
+        "choice_mattered": 7067,
+        "trap_choice_rate": 0.5454,
+        "fewer_replies_than_alternatives": 0.2457,
+        "opp_error_rate": 0.0204,
+        "opp_error_rate_by_bucket": {
+          "quiet_only": 0.0385,
+          "tactical_only": 0.0013,
+          "two_safe": 0.0242,
+          "three_plus": 0.0121
+        },
+        "gifts": {
+          "total": 471,
+          "three_plus": 110,
+          "after_trap_choice": 85,
+          "quiet_only": 245,
+          "two_safe": 112,
+          "tactical_only": 4
+        }
+      },
+      "lost": {
+        "moves": 29207,
+        "mean_opp_safe_replies": 2.6861,
+        "left_opponent": {
+          "quiet_only": 0.2264,
+          "tactical_only": 0.1404,
+          "two_safe": 0.191,
+          "three_plus": 0.4422
+        },
+        "choice_mattered": 24199,
+        "trap_choice_rate": 0.5037,
+        "fewer_replies_than_alternatives": 0.999,
+        "opp_error_rate": 0.0143,
+        "opp_error_rate_by_bucket": {
+          "quiet_only": 0.038,
+          "tactical_only": 0.0002,
+          "two_safe": 0.0174,
+          "three_plus": 0.0053
+        },
+        "gifts": {
+          "total": 418,
+          "quiet_only": 251,
+          "after_trap_choice": 334,
+          "two_safe": 97,
+          "three_plus": 69,
+          "tactical_only": 1
+        }
+      }
+    }
+  },
+  "opp_error_rate_by_bucket": {
+    "drawn": {
+      "quiet_only": {
+        "errors": 245,
+        "turns": 15394,
+        "rate": 0.0159
+      },
+      "tactical_only": {
+        "errors": 4,
+        "turns": 6748,
+        "rate": 0.0006
+      },
+      "two_safe": {
+        "errors": 112,
+        "turns": 9242,
+        "rate": 0.0121
+      },
+      "three_plus": {
+        "errors": 110,
+        "turns": 14309,
+        "rate": 0.0077
+      }
+    },
+    "lost": {
+      "quiet_only": {
+        "errors": 251,
+        "turns": 18015,
+        "rate": 0.0139
+      },
+      "tactical_only": {
+        "errors": 1,
+        "turns": 10232,
+        "rate": 0.0001
+      },
+      "two_safe": {
+        "errors": 97,
+        "turns": 13487,
+        "rate": 0.0072
+      },
+      "three_plus": {
+        "errors": 69,
+        "turns": 25329,
+        "rate": 0.0027
+      }
+    }
+  },
+  "openings": {
+    "n": 300,
+    "first_player_won": 135,
+    "drawn": 67,
+    "first_player_lost": 98
+  },
+  "examples_quiet_trap": {
+    "nn_score_8x128_s0_r1_mcts200": [
+      {
+        "state": "lost",
+        "moves_before": "114",
+        "column": 3,
+        "ply": 3,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "11436",
+        "column": 6,
+        "ply": 5,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "1143667",
+        "column": 5,
+        "ply": 7,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "114366753",
+        "column": 6,
+        "ply": 9,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "11436675366",
+        "column": 3,
+        "ply": 11,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "1143667536636",
+        "column": 4,
+        "ply": 13,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "1143667536636445775",
+        "column": 5,
+        "ply": 19,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "1143667536636445775555226221211",
+        "column": 1,
+        "ply": 31,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "11436675366364457755552262212111277",
+        "column": 7,
+        "ply": 35,
+        "options": [
+          3,
+          4,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "73352",
+        "column": 3,
+        "ply": 5,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    ],
+    "pons_perfect": [
+      {
+        "state": "lost",
+        "moves_before": "114",
+        "column": 4,
+        "ply": 3,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "1144446",
+        "column": 5,
+        "ply": 7,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "114444652",
+        "column": 3,
+        "ply": 9,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "11444465233",
+        "column": 3,
+        "ply": 11,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "1144446523333",
+        "column": 5,
+        "ply": 13,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "11444465233335441",
+        "column": 2,
+        "ply": 17,
+        "options": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "733524635",
+        "column": 4,
+        "ply": 9,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "514654553",
+        "column": 2,
+        "ply": 9,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "7674444666621224",
+        "column": 2,
+        "ply": 16,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "7674444666621224253533",
+        "column": 3,
+        "ply": 22,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    ],
+    "nn_ens3_score_8x128_mcts200": [
+      {
+        "state": "lost",
+        "moves_before": "73352",
+        "column": 3,
+        "ply": 5,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "7335235",
+        "column": 2,
+        "ply": 7,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "733523524",
+        "column": 3,
+        "ply": 9,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "7335235243133172244",
+        "column": 7,
+        "ply": 19,
+        "options": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "114",
+        "column": 3,
+        "ply": 3,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "11436",
+        "column": 6,
+        "ply": 5,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "1143667",
+        "column": 5,
+        "ply": 7,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "114366753",
+        "column": 6,
+        "ply": 9,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "11436675366",
+        "column": 3,
+        "ply": 11,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "1143667536636",
+        "column": 4,
+        "ply": 13,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    ],
+    "nn_distill_ens3_10x192_mcts200": [
+      {
+        "state": "lost",
+        "moves_before": "114",
+        "column": 4,
+        "ply": 3,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "1144445",
+        "column": 6,
+        "ply": 7,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "114444562",
+        "column": 3,
+        "ply": 9,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "11444456233",
+        "column": 3,
+        "ply": 11,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "1144445623333",
+        "column": 6,
+        "ply": 13,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "11444456233336566",
+        "column": 4,
+        "ply": 17,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "1144445623333656645",
+        "column": 5,
+        "ply": 19,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "11444456233336566455533774576",
+        "column": 1,
+        "ply": 29,
+        "options": [
+          1,
+          2,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "73352",
+        "column": 3,
+        "ply": 5,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "7335235",
+        "column": 2,
+        "ply": 7,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    ],
+    "nn_distill_ens3_12x128_mcts200": [
+      {
+        "state": "lost",
+        "moves_before": "114",
+        "column": 4,
+        "ply": 3,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "1144445",
+        "column": 6,
+        "ply": 7,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "114444562",
+        "column": 3,
+        "ply": 9,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "11444456233",
+        "column": 3,
+        "ply": 11,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "1144445623333",
+        "column": 6,
+        "ply": 13,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "11444456233336566",
+        "column": 4,
+        "ply": 17,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "1144445623333656645",
+        "column": 5,
+        "ply": 19,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "1144445623333656645553345",
+        "column": 1,
+        "ply": 25,
+        "options": [
+          1,
+          2,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "7264344324",
+        "column": 6,
+        "ply": 10,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "726434432466",
+        "column": 2,
+        "ply": 12,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    ],
+    "bruneton_az": [
+      {
+        "state": "lost",
+        "moves_before": "114",
+        "column": 4,
+        "ply": 3,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "1144445",
+        "column": 6,
+        "ply": 7,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "114444562",
+        "column": 3,
+        "ply": 9,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "11444456233",
+        "column": 3,
+        "ply": 11,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "114444562333354",
+        "column": 6,
+        "ply": 15,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "11444456233335465",
+        "column": 5,
+        "ply": 17,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "51465",
+        "column": 5,
+        "ply": 5,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "73352",
+        "column": 3,
+        "ply": 5,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "7335235",
+        "column": 3,
+        "ply": 7,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "733523534",
+        "column": 4,
+        "ply": 9,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    ],
+    "nn_sup_6x64_mcts200": [
+      {
+        "state": "lost",
+        "moves_before": "114",
+        "column": 3,
+        "ply": 3,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "11436",
+        "column": 6,
+        "ply": 5,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "1143667",
+        "column": 5,
+        "ply": 7,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "114366753",
+        "column": 3,
+        "ply": 9,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "11436675335",
+        "column": 3,
+        "ply": 11,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "1143667533535",
+        "column": 5,
+        "ply": 13,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "11436675335355633676565",
+        "column": 4,
+        "ply": 23,
+        "options": [
+          1,
+          2,
+          4,
+          7
+        ]
+      },
+      {
+        "state": "drawn",
+        "moves_before": "1144444222",
+        "column": 2,
+        "ply": 10,
+        "options": [
+          2,
+          5
+        ]
+      },
+      {
+        "state": "drawn",
+        "moves_before": "114444422222537663",
+        "column": 6,
+        "ply": 18,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "drawn",
+        "moves_before": "1144444222225376636336",
+        "column": 3,
+        "ply": 22,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          7
+        ]
+      }
+    ],
+    "nn_az_6x64_mcts200": [
+      {
+        "state": "lost",
+        "moves_before": "114",
+        "column": 3,
+        "ply": 3,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "11436",
+        "column": 6,
+        "ply": 5,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "1143667",
+        "column": 5,
+        "ply": 7,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "114366753",
+        "column": 5,
+        "ply": 9,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "1143667535755327373537752",
+        "column": 2,
+        "ply": 25,
+        "options": [
+          1,
+          2,
+          4,
+          6
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "51465",
+        "column": 5,
+        "ply": 5,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "5146554",
+        "column": 6,
+        "ply": 7,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "514655462",
+        "column": 3,
+        "ply": 9,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "51465546233",
+        "column": 2,
+        "ply": 11,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "73352",
+        "column": 3,
+        "ply": 5,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    ],
+    "nn_ppo_6x64_mcts200": [
+      {
+        "state": "lost",
+        "moves_before": "114",
+        "column": 3,
+        "ply": 3,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "73352",
+        "column": 3,
+        "ply": 5,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "7335235",
+        "column": 2,
+        "ply": 7,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "733523524",
+        "column": 1,
+        "ply": 9,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "73352352415",
+        "column": 5,
+        "ply": 11,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "7335235241556",
+        "column": 4,
+        "ply": 13,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "733523524155646",
+        "column": 6,
+        "ply": 15,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "drawn",
+        "moves_before": "1144444222",
+        "column": 2,
+        "ply": 10,
+        "options": [
+          2,
+          5
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "1144444222226555",
+        "column": 5,
+        "ply": 16,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "114444422222655553",
+        "column": 7,
+        "ply": 18,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    ],
+    "nn_ppo_from_sup_policy": [
+      {
+        "state": "lost",
+        "moves_before": "114",
+        "column": 3,
+        "ply": 3,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "11436",
+        "column": 6,
+        "ply": 5,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "1143667",
+        "column": 5,
+        "ply": 7,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "114366753",
+        "column": 3,
+        "ply": 9,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "11436675335",
+        "column": 3,
+        "ply": 11,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "1143667533535",
+        "column": 5,
+        "ply": 13,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "1143667533535566733",
+        "column": 4,
+        "ply": 19,
+        "options": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "drawn",
+        "moves_before": "1144444222",
+        "column": 2,
+        "ply": 10,
+        "options": [
+          2,
+          5
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "1144444222226555",
+        "column": 4,
+        "ply": 16,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "7264344324",
+        "column": 6,
+        "ply": 10,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    ],
+    "nn_distill_az_2x32_policy": [
+      {
+        "state": "lost",
+        "moves_before": "73352",
+        "column": 3,
+        "ply": 5,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "7335235",
+        "column": 3,
+        "ply": 7,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "733523534",
+        "column": 4,
+        "ply": 9,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "73352353444332446",
+        "column": 6,
+        "ply": 17,
+        "options": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "733523534443324466665",
+        "column": 5,
+        "ply": 21,
+        "options": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "114",
+        "column": 3,
+        "ply": 3,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "1143636643344",
+        "column": 3,
+        "ply": 13,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "51465",
+        "column": 5,
+        "ply": 5,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "11444423",
+        "column": 3,
+        "ply": 8,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "1144442333",
+        "column": 3,
+        "ply": 10,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    ],
+    "nn_ens3_score_8x128_policy": [
+      {
+        "state": "lost",
+        "moves_before": "114",
+        "column": 3,
+        "ply": 3,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "11436",
+        "column": 6,
+        "ply": 5,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "1143667",
+        "column": 5,
+        "ply": 7,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "114366753",
+        "column": 4,
+        "ply": 9,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "11436675344",
+        "column": 6,
+        "ply": 11,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "1143667534466365775",
+        "column": 5,
+        "ply": 19,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "1143667534466365775555226221211",
+        "column": 1,
+        "ply": 31,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "11436675344663657755552262212111277",
+        "column": 7,
+        "ply": 35,
+        "options": [
+          3,
+          4,
+          7
+        ]
+      },
+      {
+        "state": "drawn",
+        "moves_before": "1144444222",
+        "column": 2,
+        "ply": 10,
+        "options": [
+          2,
+          5
+        ]
+      },
+      {
+        "state": "drawn",
+        "moves_before": "11444442222265",
+        "column": 6,
+        "ply": 14,
+        "options": [
+          4,
+          6,
+          7
+        ]
+      }
+    ],
+    "nn_ens3_distill_ens3_10x192_mcts200": [
+      {
+        "state": "lost",
+        "moves_before": "356553",
+        "column": 6,
+        "ply": 6,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "3565536666",
+        "column": 2,
+        "ply": 10,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "61456",
+        "column": 6,
+        "ply": 5,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "12264",
+        "column": 4,
+        "ply": 5,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "1226446",
+        "column": 2,
+        "ply": 7,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "12264462625226364",
+        "column": 4,
+        "ply": 17,
+        "options": [
+          1,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "12264462625226364444617",
+        "column": 1,
+        "ply": 23,
+        "options": [
+          1,
+          3,
+          5,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "122644626252263644446171711",
+        "column": 7,
+        "ply": 27,
+        "options": [
+          1,
+          3,
+          5,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "12",
+        "column": 2,
+        "ply": 2,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "122225",
+        "column": 4,
+        "ply": 6,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    ],
+    "nn_ens3_distill_ens3_12x128_mcts200": [
+      {
+        "state": "lost",
+        "moves_before": "73352",
+        "column": 3,
+        "ply": 5,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "7335235",
+        "column": 2,
+        "ply": 7,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "733523524",
+        "column": 3,
+        "ply": 9,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "7335235243133",
+        "column": 2,
+        "ply": 13,
+        "options": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "73352352431332222171111",
+        "column": 7,
+        "ply": 23,
+        "options": [
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "7264344324",
+        "column": 6,
+        "ply": 10,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "726434432466",
+        "column": 2,
+        "ply": 12,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "726434432466232234",
+        "column": 3,
+        "ply": 18,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "51465455663",
+        "column": 2,
+        "ply": 11,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "5146545566323",
+        "column": 3,
+        "ply": 13,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    ],
+    "nn_score_8x128_s0_r1_hybrid16_mcts200": [
+      {
+        "state": "lost",
+        "moves_before": "114",
+        "column": 3,
+        "ply": 3,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "11436",
+        "column": 6,
+        "ply": 5,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "1143667",
+        "column": 5,
+        "ply": 7,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "114366753",
+        "column": 6,
+        "ply": 9,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "11436675366",
+        "column": 3,
+        "ply": 11,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "1143667536636",
+        "column": 4,
+        "ply": 13,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "1143667536636445775",
+        "column": 5,
+        "ply": 19,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "114366753663644577555",
+        "column": 3,
+        "ply": 21,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "11436675366364457755533352222622111",
+        "column": 1,
+        "ply": 35,
+        "options": [
+          1,
+          4,
+          7
+        ]
+      },
+      {
+        "state": "lost",
+        "moves_before": "7264344324",
+        "column": 6,
+        "ply": 10,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    ]
+  },
+  "unsolved_lookups": 0,
+  "run": "pons_gauntlet",
+  "games": 5813,
+  "min_ply": 0,
+  "solver": [
+    {
+      "solved": 65953,
+      "failed": 0,
+      "failed_examples": [],
+      "seconds": 73.5
+    },
+    {
+      "solved": 106487,
+      "failed": 0,
+      "failed_examples": [],
+      "seconds": 170.1
+    }
+  ]
+}

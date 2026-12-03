@@ -1,0 +1,685 @@
+{
+  "bots": [
+    "pons_perfect",
+    "nn_score_8x128_s0_r1_mcts200",
+    "nn_ens3_score_8x128_mcts200",
+    "nn_distill_ens3_10x192_mcts200",
+    "nn_distill_ens3_12x128_mcts200",
+    "nn_ens3_distill_ens3_10x192_mcts200",
+    "nn_ens3_distill_ens3_12x128_mcts200"
+  ],
+  "matrix": [
+    [
+      null,
+      0.54,
+      0.5275,
+      0.52,
+      0.53,
+      0.9525,
+      0.545
+    ],
+    [
+      0.46,
+      null,
+      0.475,
+      0.4975,
+      0.49,
+      0.94,
+      0.5025
+    ],
+    [
+      0.4725,
+      0.525,
+      null,
+      0.5125,
+      0.51,
+      0.9325,
+      0.525
+    ],
+    [
+      0.48,
+      0.5025,
+      0.4875,
+      null,
+      0.4975,
+      0.915,
+      0.5325
+    ],
+    [
+      0.47,
+      0.51,
+      0.49,
+      0.5025,
+      null,
+      0.9175,
+      0.5325
+    ],
+    [
+      0.0475,
+      0.06,
+      0.0675,
+      0.085,
+      0.0825,
+      null,
+      0.2175
+    ],
+    [
+      0.455,
+      0.4975,
+      0.475,
+      0.4675,
+      0.4675,
+      0.7825,
+      null
+    ]
+  ],
+  "wdl": {
+    "nn_score_8x128_s0_r1_mcts200": {
+      "nn_ens3_score_8x128_mcts200": [
+        65,
+        60,
+        75
+      ],
+      "nn_distill_ens3_10x192_mcts200": [
+        77,
+        45,
+        78
+      ],
+      "nn_distill_ens3_12x128_mcts200": [
+        69,
+        58,
+        73
+      ],
+      "pons_perfect": [
+        68,
+        48,
+        84
+      ],
+      "nn_ens3_distill_ens3_10x192_mcts200": [
+        186,
+        4,
+        10
+      ],
+      "nn_ens3_distill_ens3_12x128_mcts200": [
+        75,
+        51,
+        74
+      ]
+    },
+    "nn_ens3_score_8x128_mcts200": {
+      "nn_score_8x128_s0_r1_mcts200": [
+        75,
+        60,
+        65
+      ],
+      "nn_distill_ens3_10x192_mcts200": [
+        79,
+        47,
+        74
+      ],
+      "nn_distill_ens3_12x128_mcts200": [
+        74,
+        56,
+        70
+      ],
+      "pons_perfect": [
+        70,
+        49,
+        81
+      ],
+      "nn_ens3_distill_ens3_10x192_mcts200": [
+        184,
+        5,
+        11
+      ],
+      "nn_ens3_distill_ens3_12x128_mcts200": [
+        80,
+        50,
+        70
+      ]
+    },
+    "nn_distill_ens3_10x192_mcts200": {
+      "nn_score_8x128_s0_r1_mcts200": [
+        78,
+        45,
+        77
+      ],
+      "nn_ens3_score_8x128_mcts200": [
+        74,
+        47,
+        79
+      ],
+      "nn_distill_ens3_12x128_mcts200": [
+        75,
+        49,
+        76
+      ],
+      "pons_perfect": [
+        73,
+        46,
+        81
+      ],
+      "nn_ens3_distill_ens3_10x192_mcts200": [
+        181,
+        4,
+        15
+      ],
+      "nn_ens3_distill_ens3_12x128_mcts200": [
+        86,
+        41,
+        73
+      ]
+    },
+    "nn_distill_ens3_12x128_mcts200": {
+      "nn_score_8x128_s0_r1_mcts200": [
+        73,
+        58,
+        69
+      ],
+      "nn_ens3_score_8x128_mcts200": [
+        70,
+        56,
+        74
+      ],
+      "nn_distill_ens3_10x192_mcts200": [
+        76,
+        49,
+        75
+      ],
+      "pons_perfect": [
+        68,
+        52,
+        80
+      ],
+      "nn_ens3_distill_ens3_10x192_mcts200": [
+        182,
+        3,
+        15
+      ],
+      "nn_ens3_distill_ens3_12x128_mcts200": [
+        81,
+        51,
+        68
+      ]
+    },
+    "pons_perfect": {
+      "nn_score_8x128_s0_r1_mcts200": [
+        84,
+        48,
+        68
+      ],
+      "nn_ens3_score_8x128_mcts200": [
+        81,
+        49,
+        70
+      ],
+      "nn_distill_ens3_10x192_mcts200": [
+        81,
+        46,
+        73
+      ],
+      "nn_distill_ens3_12x128_mcts200": [
+        80,
+        52,
+        68
+      ],
+      "nn_ens3_distill_ens3_10x192_mcts200": [
+        190,
+        1,
+        9
+      ],
+      "nn_ens3_distill_ens3_12x128_mcts200": [
+        85,
+        48,
+        67
+      ]
+    },
+    "nn_ens3_distill_ens3_10x192_mcts200": {
+      "pons_perfect": [
+        9,
+        1,
+        190
+      ],
+      "nn_score_8x128_s0_r1_mcts200": [
+        10,
+        4,
+        186
+      ],
+      "nn_ens3_score_8x128_mcts200": [
+        11,
+        5,
+        184
+      ],
+      "nn_distill_ens3_10x192_mcts200": [
+        15,
+        4,
+        181
+      ],
+      "nn_distill_ens3_12x128_mcts200": [
+        15,
+        3,
+        182
+      ],
+      "nn_ens3_distill_ens3_12x128_mcts200": [
+        42,
+        3,
+        155
+      ]
+    },
+    "nn_ens3_distill_ens3_12x128_mcts200": {
+      "pons_perfect": [
+        67,
+        48,
+        85
+      ],
+      "nn_score_8x128_s0_r1_mcts200": [
+        74,
+        51,
+        75
+      ],
+      "nn_ens3_score_8x128_mcts200": [
+        70,
+        50,
+        80
+      ],
+      "nn_distill_ens3_10x192_mcts200": [
+        73,
+        41,
+        86
+      ],
+      "nn_distill_ens3_12x128_mcts200": [
+        68,
+        51,
+        81
+      ],
+      "nn_ens3_distill_ens3_10x192_mcts200": [
+        155,
+        3,
+        42
+      ]
+    }
+  },
+  "per_bot": {
+    "pons_perfect": {
+      "games": 1200,
+      "score": 0.6025,
+      "wins": 601,
+      "draws": 244,
+      "losses": 355,
+      "score_moving_first": 0.6317,
+      "avg_ms": 23.6,
+      "max_ms": 1068.6,
+      "forfeits": 0
+    },
+    "nn_score_8x128_s0_r1_mcts200": {
+      "games": 1200,
+      "score": 0.5608,
+      "wins": 540,
+      "draws": 266,
+      "losses": 394,
+      "score_moving_first": 0.5783,
+      "avg_ms": 387.6,
+      "max_ms": 2914.3,
+      "forfeits": 0
+    },
+    "nn_ens3_score_8x128_mcts200": {
+      "games": 1200,
+      "score": 0.5796,
+      "wins": 562,
+      "draws": 267,
+      "losses": 371,
+      "score_moving_first": 0.6017,
+      "avg_ms": 1209.0,
+      "max_ms": 7747.7,
+      "forfeits": 0
+    },
+    "nn_distill_ens3_10x192_mcts200": {
+      "games": 1200,
+      "score": 0.5692,
+      "wins": 567,
+      "draws": 232,
+      "losses": 401,
+      "score_moving_first": 0.5933,
+      "avg_ms": 1097.4,
+      "max_ms": 8648.7,
+      "forfeits": 0
+    },
+    "nn_distill_ens3_12x128_mcts200": {
+      "games": 1200,
+      "score": 0.5704,
+      "wins": 550,
+      "draws": 269,
+      "losses": 381,
+      "score_moving_first": 0.5925,
+      "avg_ms": 594.9,
+      "max_ms": 4059.7,
+      "forfeits": 0
+    },
+    "nn_ens3_distill_ens3_10x192_mcts200": {
+      "games": 1200,
+      "score": 0.0933,
+      "wins": 102,
+      "draws": 20,
+      "losses": 1078,
+      "score_moving_first": 0.1325,
+      "avg_ms": 397.9,
+      "max_ms": 10048.3,
+      "forfeits": 1000
+    },
+    "nn_ens3_distill_ens3_12x128_mcts200": {
+      "games": 1200,
+      "score": 0.5242,
+      "wins": 507,
+      "draws": 244,
+      "losses": 449,
+      "score_moving_first": 0.5508,
+      "avg_ms": 1824.7,
+      "max_ms": 10020.0,
+      "forfeits": 78
+    }
+  },
+  "elo": {
+    "pons_perfect": {
+      "elo": 1883.0,
+      "lo": 1883.0,
+      "hi": 1883.0
+    },
+    "nn_score_8x128_s0_r1_mcts200": {
+      "elo": 1855.4,
+      "lo": 1846.1,
+      "hi": 1865.2
+    },
+    "nn_ens3_score_8x128_mcts200": {
+      "elo": 1867.8,
+      "lo": 1859.1,
+      "hi": 1877.6
+    },
+    "nn_distill_ens3_10x192_mcts200": {
+      "elo": 1860.9,
+      "lo": 1852.3,
+      "hi": 1869.7
+    },
+    "nn_distill_ens3_12x128_mcts200": {
+      "elo": 1861.8,
+      "lo": 1853.6,
+      "hi": 1870.3
+    },
+    "nn_ens3_distill_ens3_10x192_mcts200": {
+      "elo": 1464.5,
+      "lo": 1437.3,
+      "hi": 1491.0
+    },
+    "nn_ens3_distill_ens3_12x128_mcts200": {
+      "elo": 1831.3,
+      "lo": 1820.4,
+      "hi": 1842.0
+    }
+  },
+  "elo_anchor": "pons_perfect",
+  "elo_anchor_value": 1883.0,
+  "unrated": [],
+  "first_player_score": 0.5258,
+  "games": 4200,
+  "decisive": 3429,
+  "forfeits": [
+    "nn_ens3_distill_ens3_10x192_mcts200: move timeout: no move within 10s",
+    "nn_ens3_distill_ens3_10x192_mcts200: move timeout: no move within 10s",
+    "nn_ens3_distill_ens3_10x192_mcts200: move timeout: no move within 10s",
+    "nn_ens3_distill_ens3_10x192_mcts200: move timeout: no move within 10s",
+    "nn_ens3_distill_ens3_10x192_mcts200: move timeout: no move within 10s",
+    "nn_ens3_distill_ens3_10x192_mcts200: move timeout: no move within 10s",
+    "nn_ens3_distill_ens3_10x192_mcts200: move timeout: no move within 10s",
+    "nn_ens3_distill_ens3_10x192_mcts200: move timeout: no move within 10s",
+    "nn_ens3_distill_ens3_10x192_mcts200: move timeout: no move within 10s",
+    "nn_ens3_distill_ens3_10x192_mcts200: move timeout: no move within 10s",
+    "nn_ens3_distill_ens3_10x192_mcts200: move timeout: no move within 10s",
+    "nn_ens3_distill_ens3_10x192_mcts200: move timeout: no move within 10s",
+    "nn_ens3_distill_ens3_10x192_mcts200: move timeout: no move within 10s",
+    "nn_ens3_distill_ens3_10x192_mcts200: move timeout: no move within 10s",
+    "nn_ens3_distill_ens3_10x192_mcts200: move timeout: no move within 10s",
+    "nn_ens3_distill_ens3_10x192_mcts200: move timeout: no move within 10s",
+    "nn_ens3_distill_ens3_10x192_mcts200: move timeout: no move within 10s",
+    "nn_ens3_distill_ens3_10x192_mcts200: move timeout: no move within 10s",
+    "nn_ens3_distill_ens3_10x192_mcts200: move timeout: no move within 10s",
+    "nn_ens3_distill_ens3_10x192_mcts200: move timeout: no move within 10s",
+    "nn_ens3_distill_ens3_10x192_mcts200: move timeout: no move within 10s",
+    "nn_ens3_distill_ens3_10x192_mcts200: move timeout: no move within 10s",
+    "nn_ens3_distill_ens3_10x192_mcts200: move timeout: no move within 10s",
+    "nn_ens3_distill_ens3_10x192_mcts200: move timeout: no move within 10s",
+    "nn_ens3_distill_ens3_10x192_mcts200: move timeout: no move within 10s",
+    "nn_ens3_distill_ens3_10x192_mcts200: move timeout: no move within 10s",
+    "nn_ens3_distill_ens3_10x192_mcts200: move timeout: no move within 10s",
+    "nn_ens3_distill_ens3_10x192_mcts200: move timeout: no move within 10s",
+    "nn_ens3_distill_ens3_10x192_mcts200: move timeout: no move within 10s",
+    "nn_ens3_distill_ens3_10x192_mcts200: move timeout: no move within 10s",
+    "nn_ens3_distill_ens3_10x192_mcts200: move timeout: no move within 10s",
+    "nn_ens3_distill_ens3_10x192_mcts200: move timeout: no move within 10s",
+    "nn_ens3_distill_ens3_10x192_mcts200: move timeout: no move within 10s",
+    "nn_ens3_distill_ens3_10x192_mcts200: move timeout: no move within 10s",
+    "nn_ens3_distill_ens3_10x192_mcts200: move timeout: no move within 10s",
+    "nn_ens3_distill_ens3_10x192_mcts200: move timeout: no move within 10s",
+    "nn_ens3_distill_ens3_10x192_mcts200: move timeout: no move within 10s",
+    "nn_ens3_distill_ens3_10x192_mcts200: move timeout: no move within 10s",
+    "nn_ens3_distill_ens3_10x192_mcts200: move timeout: no move within 10s",
+    "nn_ens3_distill_ens3_10x192_mcts200: move timeout: no move within 10s",
+    "nn_ens3_distill_ens3_10x192_mcts200: move timeout: no move within 10s",
+    "nn_ens3_distill_ens3_10x192_mcts200: move timeout: no move within 10s",
+    "nn_ens3_distill_ens3_10x192_mcts200: move timeout: no move within 10s",
+    "nn_ens3_distill_ens3_10x192_mcts200: move timeout: no move within 10s",
+    "nn_ens3_distill_ens3_10x192_mcts200: move timeout: no move within 10s",
+    "nn_ens3_distill_ens3_10x192_mcts200: move timeout: no move within 10s",
+    "nn_ens3_distill_ens3_10x192_mcts200: move timeout: no move within 10s",
+    "nn_ens3_distill_ens3_10x192_mcts200: move timeout: no move within 10s",
+    "nn_ens3_distill_ens3_10x192_mcts200: move timeout: no move within 10s",
+    "nn_ens3_distill_ens3_10x192_mcts200: move timeout: no move within 10s"
+  ],
+  "meta": {
+    "name": "nets_rr",
+    "openings": [
+      "11",
+      "726",
+      "7335",
+      "51",
+      "6246",
+      "767",
+      "3545",
+      "171",
+      "434",
+      "525",
+      "22",
+      "23",
+      "25",
+      "3565",
+      "47",
+      "657",
+      "753",
+      "742",
+      "664",
+      "5243",
+      "557",
+      "644",
+      "565",
+      "4462",
+      "53",
+      "337",
+      "7555",
+      "6554",
+      "624",
+      "3651",
+      "617",
+      "61",
+      "56",
+      "2732",
+      "14",
+      "7113",
+      "226",
+      "1332",
+      "62",
+      "6145",
+      "72",
+      "566",
+      "1334",
+      "34",
+      "7561",
+      "747",
+      "6242",
+      "711",
+      "772",
+      "5744",
+      "3273",
+      "354",
+      "1652",
+      "1312",
+      "21",
+      "625",
+      "1226",
+      "131",
+      "2577",
+      "6336",
+      "421",
+      "6121",
+      "12",
+      "4267",
+      "451",
+      "5145",
+      "2167",
+      "315",
+      "633",
+      "113",
+      "7174",
+      "46",
+      "425",
+      "1131",
+      "361",
+      "15",
+      "464",
+      "642",
+      "1156",
+      "4334",
+      "457",
+      "667",
+      "476",
+      "422",
+      "535",
+      "666",
+      "1132",
+      "2741",
+      "1234",
+      "3425",
+      "125",
+      "2473",
+      "1754",
+      "2451",
+      "343",
+      "6466",
+      "6617",
+      "1345",
+      "4627",
+      "4214"
+    ],
+    "seed": 2,
+    "created": "2026-12-03T12:35:33",
+    "seconds": 4632.6,
+    "workers": 12,
+    "threads_per_worker": 1,
+    "move_timeout": 10.0,
+    "game_timeout": 300.0,
+    "roster": null,
+    "elo_anchor": "pons_perfect:1883",
+    "scheduled": 4200,
+    "recorded": 4200,
+    "missing": 0,
+    "duplicates": 0,
+    "command": "/home/connor/projects/introAI/connect4/arena/tournament.py --name nets_rr --openings 100 --seed 2 --workers 12 --resume --elo-anchor pons_perfect:1883 --bots pons_perfect --add-nn nn:runs/score_8x128_s0_r1/best.npz:mcts:200 --add-nn nn:runs/score_8x128_s0_r1/best.npz+runs/score_8x128_s1_r1/best.npz+runs/score_8x128_s2_r1/best.npz:mcts:200 --add-nn nn:runs/distill_ens3_10x192/best.npz:mcts:200 --add-nn nn:runs/distill_ens3_12x128/best.npz:mcts:200 --add-nn nn:runs/distill_ens3_10x192/best.npz+runs/distill_ens3_10x192_s8/best.npz+runs/distill_ens3_10x192_s9/best.npz:mcts:200 --add-nn nn:runs/distill_ens3_12x128/best.npz+runs/distill_ens3_12x128_s8/best.npz+runs/distill_ens3_12x128_s9/best.npz:mcts:200",
+    "machine": {
+      "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+      "python": "3.12.3",
+      "cpus": 16
+    }
+  },
+  "bot_info": {
+    "pons_perfect": {
+      "label": "Pons solver (perfect play)",
+      "group": "open source",
+      "author": "Pascal Pons",
+      "url": "https://github.com/PascalPons/connect4",
+      "commit": "d6ba50d",
+      "license": "AGPL-3.0",
+      "lang": "C++",
+      "algorithm": "Exact solver: negamax + alpha-beta on bitboards, transposition table, iterative null-window search, opening book. Never makes a mistake.",
+      "params": {}
+    },
+    "nn_score_8x128_s0_r1_mcts200": {
+      "label": "Our neural net (score_8x128_s0_r1, mcts200)",
+      "group": "ours",
+      "author": "Connor Thelen",
+      "url": "",
+      "license": "",
+      "lang": "Python / numpy",
+      "algorithm": "Our ResNet policy+value network + PUCT MCTS (200 simulations).",
+      "params": {
+        "model": "runs/score_8x128_s0_r1/best.npz"
+      }
+    },
+    "nn_ens3_score_8x128_mcts200": {
+      "label": "Ensemble of 3 nets (score_8x128_s0_r1, score_8x128_s1_r1, score_8x128_s2_r1; mcts200)",
+      "group": "ours",
+      "author": "Connor Thelen",
+      "url": "",
+      "license": "",
+      "lang": "Python / numpy",
+      "algorithm": "Our ResNet policy+value network + PUCT MCTS (200 simulations).",
+      "params": {
+        "model": "runs/score_8x128_s0_r1/best.npz+runs/score_8x128_s1_r1/best.npz+runs/score_8x128_s2_r1/best.npz"
+      }
+    },
+    "nn_distill_ens3_10x192_mcts200": {
+      "label": "Our neural net (distill_ens3_10x192, mcts200)",
+      "group": "ours",
+      "author": "Connor Thelen",
+      "url": "",
+      "license": "",
+      "lang": "Python / numpy",
+      "algorithm": "Our ResNet policy+value network + PUCT MCTS (200 simulations).",
+      "params": {
+        "model": "runs/distill_ens3_10x192/best.npz"
+      }
+    },
+    "nn_distill_ens3_12x128_mcts200": {
+      "label": "Our neural net (distill_ens3_12x128, mcts200)",
+      "group": "ours",
+      "author": "Connor Thelen",
+      "url": "",
+      "license": "",
+      "lang": "Python / numpy",
+      "algorithm": "Our ResNet policy+value network + PUCT MCTS (200 simulations).",
+      "params": {
+        "model": "runs/distill_ens3_12x128/best.npz"
+      }
+    },
+    "nn_ens3_distill_ens3_10x192_mcts200": {
+      "label": "Ensemble of 3 nets (distill_ens3_10x192, distill_ens3_10x192_s8, distill_ens3_10x192_s9; mcts200)",
+      "group": "ours",
+      "author": "Connor Thelen",
+      "url": "",
+      "license": "",
+      "lang": "Python / numpy",
+      "algorithm": "Our ResNet policy+value network + PUCT MCTS (200 simulations).",
+      "params": {
+        "model": "runs/distill_ens3_10x192/best.npz+runs/distill_ens3_10x192_s8/best.npz+runs/distill_ens3_10x192_s9/best.npz"
+      }
+    },
+    "nn_ens3_distill_ens3_12x128_mcts200": {
+      "label": "Ensemble of 3 nets (distill_ens3_12x128, distill_ens3_12x128_s8, distill_ens3_12x128_s9; mcts200)",
+      "group": "ours",
+      "author": "Connor Thelen",
+      "url": "",
+      "license": "",
+      "lang": "Python / numpy",
+      "algorithm": "Our ResNet policy+value network + PUCT MCTS (200 simulations).",
+      "params": {
+        "model": "runs/distill_ens3_12x128/best.npz+runs/distill_ens3_12x128_s8/best.npz+runs/distill_ens3_12x128_s9/best.npz"
+      }
+    }
+  }
+}

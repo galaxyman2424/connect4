@@ -1,0 +1,1618 @@
+{
+  "bots": {
+    "bruneton_az": {
+      "turns_not_lost": 12641,
+      "own_error_rate": 0.1193,
+      "mean_opp_safe_replies": 4.1236,
+      "left_opponent": {
+        "quiet_only": 0.156,
+        "tactical_only": 0.037,
+        "two_safe": 0.134,
+        "three_plus": 0.673
+      },
+      "had_choice": 6550,
+      "choice_mattered": 3306,
+      "trap_choice_rate": 0.5242,
+      "fewer_replies_than_alternatives": 0.3804,
+      "opp_error_rate_after_its_moves": {
+        "quiet_only": 0.091,
+        "tactical_only": 0.0083,
+        "two_safe": 0.0486,
+        "three_plus": 0.0265
+      },
+      "opp_errors_total": 217,
+      "opp_turns_total": 4166,
+      "gifts_received": {
+        "total": 217,
+        "quiet_only": 132,
+        "after_trap_choice": 58,
+        "two_safe": 43,
+        "three_plus": 39,
+        "tactical_only": 3
+      },
+      "score_by_start": {
+        "won": {
+          "games": 684,
+          "score": 0.5336
+        },
+        "drawn": {
+          "games": 432,
+          "score": 0.2477
+        },
+        "lost": {
+          "games": 684,
+          "score": 0.1396
+        }
+      }
+    },
+    "nn_az_6x64_mcts200": {
+      "turns_not_lost": 18504,
+      "own_error_rate": 0.0426,
+      "mean_opp_safe_replies": 4.1329,
+      "left_opponent": {
+        "quiet_only": 0.1326,
+        "tactical_only": 0.0403,
+        "two_safe": 0.1277,
+        "three_plus": 0.6994
+      },
+      "had_choice": 10096,
+      "choice_mattered": 4792,
+      "trap_choice_rate": 0.5824,
+      "fewer_replies_than_alternatives": 0.3904,
+      "opp_error_rate_after_its_moves": {
+        "quiet_only": 0.0956,
+        "tactical_only": 0.0048,
+        "two_safe": 0.0518,
+        "three_plus": 0.0224
+      },
+      "opp_errors_total": 270,
+      "opp_turns_total": 5242,
+      "gifts_received": {
+        "total": 270,
+        "two_safe": 55,
+        "after_trap_choice": 73,
+        "quiet_only": 173,
+        "three_plus": 39,
+        "tactical_only": 3
+      },
+      "score_by_start": {
+        "won": {
+          "games": 684,
+          "score": 0.8604
+        },
+        "drawn": {
+          "games": 432,
+          "score": 0.5058
+        },
+        "lost": {
+          "games": 684,
+          "score": 0.3092
+        }
+      }
+    },
+    "nn_distill_az_2x32_policy": {
+      "turns_not_lost": 12947,
+      "own_error_rate": 0.1202,
+      "mean_opp_safe_replies": 3.9315,
+      "left_opponent": {
+        "quiet_only": 0.1828,
+        "tactical_only": 0.057,
+        "two_safe": 0.1275,
+        "three_plus": 0.6327
+      },
+      "had_choice": 6932,
+      "choice_mattered": 3532,
+      "trap_choice_rate": 0.547,
+      "fewer_replies_than_alternatives": 0.4068,
+      "opp_error_rate_after_its_moves": {
+        "quiet_only": 0.0855,
+        "tactical_only": 0.01,
+        "two_safe": 0.0519,
+        "three_plus": 0.0176
+      },
+      "opp_errors_total": 246,
+      "opp_turns_total": 5106,
+      "gifts_received": {
+        "total": 246,
+        "two_safe": 52,
+        "after_trap_choice": 68,
+        "quiet_only": 159,
+        "three_plus": 29,
+        "tactical_only": 6
+      },
+      "score_by_start": {
+        "won": {
+          "games": 684,
+          "score": 0.4327
+        },
+        "drawn": {
+          "games": 432,
+          "score": 0.228
+        },
+        "lost": {
+          "games": 684,
+          "score": 0.0943
+        }
+      }
+    },
+    "nn_ens3_score_8x128_mcts200": {
+      "turns_not_lost": 20465,
+      "own_error_rate": 0.007,
+      "mean_opp_safe_replies": 4.2832,
+      "left_opponent": {
+        "quiet_only": 0.1248,
+        "tactical_only": 0.0474,
+        "two_safe": 0.1095,
+        "three_plus": 0.7184
+      },
+      "had_choice": 11310,
+      "choice_mattered": 5521,
+      "trap_choice_rate": 0.5124,
+      "fewer_replies_than_alternatives": 0.313,
+      "opp_error_rate_after_its_moves": {
+        "quiet_only": 0.102,
+        "tactical_only": 0.0023,
+        "two_safe": 0.055,
+        "three_plus": 0.0263
+      },
+      "opp_errors_total": 346,
+      "opp_turns_total": 6637,
+      "gifts_received": {
+        "total": 346,
+        "quiet_only": 211,
+        "after_trap_choice": 101,
+        "two_safe": 69,
+        "three_plus": 64,
+        "tactical_only": 2
+      },
+      "score_by_start": {
+        "won": {
+          "games": 684,
+          "score": 0.9803
+        },
+        "drawn": {
+          "games": 432,
+          "score": 0.7593
+        },
+        "lost": {
+          "games": 684,
+          "score": 0.4101
+        }
+      }
+    },
+    "nn_ens3_score_8x128_policy": {
+      "turns_not_lost": 17152,
+      "own_error_rate": 0.0293,
+      "mean_opp_safe_replies": 4.3421,
+      "left_opponent": {
+        "quiet_only": 0.1254,
+        "tactical_only": 0.0529,
+        "two_safe": 0.1075,
+        "three_plus": 0.7143
+      },
+      "had_choice": 9381,
+      "choice_mattered": 4544,
+      "trap_choice_rate": 0.5213,
+      "fewer_replies_than_alternatives": 0.4003,
+      "opp_error_rate_after_its_moves": {
+        "quiet_only": 0.0845,
+        "tactical_only": 0.0049,
+        "two_safe": 0.0513,
+        "three_plus": 0.0217
+      },
+      "opp_errors_total": 254,
+      "opp_turns_total": 5726,
+      "gifts_received": {
+        "total": 254,
+        "two_safe": 57,
+        "after_trap_choice": 74,
+        "quiet_only": 149,
+        "three_plus": 44,
+        "tactical_only": 4
+      },
+      "score_by_start": {
+        "won": {
+          "games": 684,
+          "score": 0.8618
+        },
+        "drawn": {
+          "games": 432,
+          "score": 0.5972
+        },
+        "lost": {
+          "games": 684,
+          "score": 0.2763
+        }
+      }
+    },
+    "nn_ppo_6x64_mcts200": {
+      "turns_not_lost": 13457,
+      "own_error_rate": 0.1185,
+      "mean_opp_safe_replies": 3.6869,
+      "left_opponent": {
+        "quiet_only": 0.1936,
+        "tactical_only": 0.057,
+        "two_safe": 0.1497,
+        "three_plus": 0.5997
+      },
+      "had_choice": 7021,
+      "choice_mattered": 3578,
+      "trap_choice_rate": 0.5372,
+      "fewer_replies_than_alternatives": 0.4254,
+      "opp_error_rate_after_its_moves": {
+        "quiet_only": 0.0878,
+        "tactical_only": 0.0,
+        "two_safe": 0.0465,
+        "three_plus": 0.021
+      },
+      "opp_errors_total": 263,
+      "opp_turns_total": 5402,
+      "gifts_received": {
+        "total": 263,
+        "two_safe": 53,
+        "after_trap_choice": 90,
+        "three_plus": 35,
+        "quiet_only": 175
+      },
+      "score_by_start": {
+        "won": {
+          "games": 684,
+          "score": 0.5146
+        },
+        "drawn": {
+          "games": 432,
+          "score": 0.2778
+        },
+        "lost": {
+          "games": 684,
+          "score": 0.125
+        }
+      }
+    },
+    "nn_ppo_from_sup_policy": {
+      "turns_not_lost": 13219,
+      "own_error_rate": 0.1096,
+      "mean_opp_safe_replies": 3.8353,
+      "left_opponent": {
+        "quiet_only": 0.194,
+        "tactical_only": 0.0666,
+        "two_safe": 0.1264,
+        "three_plus": 0.613
+      },
+      "had_choice": 6809,
+      "choice_mattered": 3189,
+      "trap_choice_rate": 0.4967,
+      "fewer_replies_than_alternatives": 0.2735,
+      "opp_error_rate_after_its_moves": {
+        "quiet_only": 0.0762,
+        "tactical_only": 0.0111,
+        "two_safe": 0.0493,
+        "three_plus": 0.0191
+      },
+      "opp_errors_total": 246,
+      "opp_turns_total": 5466,
+      "gifts_received": {
+        "total": 246,
+        "two_safe": 51,
+        "after_trap_choice": 65,
+        "quiet_only": 155,
+        "three_plus": 32,
+        "tactical_only": 8
+      },
+      "score_by_start": {
+        "won": {
+          "games": 684,
+          "score": 0.5102
+        },
+        "drawn": {
+          "games": 432,
+          "score": 0.2847
+        },
+        "lost": {
+          "games": 684,
+          "score": 0.1345
+        }
+      }
+    },
+    "nn_score_8x128_s0_r1_mcts200": {
+      "turns_not_lost": 20347,
+      "own_error_rate": 0.0089,
+      "mean_opp_safe_replies": 4.2563,
+      "left_opponent": {
+        "quiet_only": 0.125,
+        "tactical_only": 0.0478,
+        "two_safe": 0.1117,
+        "three_plus": 0.7155
+      },
+      "had_choice": 11112,
+      "choice_mattered": 5447,
+      "trap_choice_rate": 0.4865,
+      "fewer_replies_than_alternatives": 0.2681,
+      "opp_error_rate_after_its_moves": {
+        "quiet_only": 0.1095,
+        "tactical_only": 0.0023,
+        "two_safe": 0.0513,
+        "three_plus": 0.0233
+      },
+      "opp_errors_total": 350,
+      "opp_turns_total": 6713,
+      "gifts_received": {
+        "total": 350,
+        "quiet_only": 225,
+        "after_trap_choice": 101,
+        "two_safe": 64,
+        "three_plus": 59,
+        "tactical_only": 2
+      },
+      "score_by_start": {
+        "won": {
+          "games": 684,
+          "score": 0.9693
+        },
+        "drawn": {
+          "games": 432,
+          "score": 0.7569
+        },
+        "lost": {
+          "games": 684,
+          "score": 0.402
+        }
+      }
+    },
+    "nn_sup_6x64_mcts200": {
+      "turns_not_lost": 17503,
+      "own_error_rate": 0.0434,
+      "mean_opp_safe_replies": 4.1641,
+      "left_opponent": {
+        "quiet_only": 0.1554,
+        "tactical_only": 0.0491,
+        "two_safe": 0.1124,
+        "three_plus": 0.6831
+      },
+      "had_choice": 9861,
+      "choice_mattered": 4969,
+      "trap_choice_rate": 0.4478,
+      "fewer_replies_than_alternatives": 0.2156,
+      "opp_error_rate_after_its_moves": {
+        "quiet_only": 0.0897,
+        "tactical_only": 0.004,
+        "two_safe": 0.053,
+        "three_plus": 0.0328
+      },
+      "opp_errors_total": 319,
+      "opp_turns_total": 5956,
+      "gifts_received": {
+        "total": 319,
+        "quiet_only": 195,
+        "after_trap_choice": 90,
+        "three_plus": 64,
+        "two_safe": 57,
+        "tactical_only": 3
+      },
+      "score_by_start": {
+        "won": {
+          "games": 684,
+          "score": 0.826
+        },
+        "drawn": {
+          "games": 432,
+          "score": 0.5856
+        },
+        "lost": {
+          "games": 684,
+          "score": 0.2887
+        }
+      }
+    },
+    "pons_perfect": {
+      "turns_not_lost": 19939,
+      "own_error_rate": 0.0,
+      "mean_opp_safe_replies": 4.3674,
+      "left_opponent": {
+        "quiet_only": 0.1063,
+        "tactical_only": 0.0451,
+        "two_safe": 0.1018,
+        "three_plus": 0.7468
+      },
+      "had_choice": 9651,
+      "choice_mattered": 4441,
+      "trap_choice_rate": 0.5828,
+      "fewer_replies_than_alternatives": 0.3465,
+      "opp_error_rate_after_its_moves": {
+        "quiet_only": 0.0863,
+        "tactical_only": 0.0048,
+        "two_safe": 0.0566,
+        "three_plus": 0.0244
+      },
+      "opp_errors_total": 290,
+      "opp_turns_total": 6505,
+      "gifts_received": {
+        "total": 290,
+        "two_safe": 69,
+        "after_trap_choice": 49,
+        "quiet_only": 151,
+        "three_plus": 66,
+        "tactical_only": 4
+      },
+      "score_by_start": {
+        "won": {
+          "games": 684,
+          "score": 1.0
+        },
+        "drawn": {
+          "games": 432,
+          "score": 0.7569
+        },
+        "lost": {
+          "games": 684,
+          "score": 0.3311
+        }
+      }
+    }
+  },
+  "opp_error_rate_by_bucket": {
+    "quiet_only": {
+      "errors": 1725,
+      "turns": 18959,
+      "rate": 0.091
+    },
+    "tactical_only": {
+      "errors": 35,
+      "turns": 7071,
+      "rate": 0.0049
+    },
+    "two_safe": {
+      "errors": 570,
+      "turns": 11030,
+      "rate": 0.0517
+    },
+    "three_plus": {
+      "errors": 471,
+      "turns": 19859,
+      "rate": 0.0237
+    }
+  },
+  "openings": {
+    "n": 100,
+    "first_player_won": 40,
+    "drawn": 24,
+    "first_player_lost": 36
+  },
+  "examples_quiet_trap": {
+    "nn_sup_6x64_mcts200": [
+      {
+        "moves_before": "733543",
+        "column": 4,
+        "ply": 6,
+        "options": [
+          4,
+          5
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "1144444222",
+        "column": 2,
+        "ply": 10,
+        "options": [
+          2,
+          5
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "114444422222566666",
+        "column": 4,
+        "ply": 18,
+        "options": [
+          2,
+          4,
+          6
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "114444422222566666412111",
+        "column": 5,
+        "ply": 24,
+        "options": [
+          3,
+          5,
+          6,
+          7
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "1144444222225666664121115536",
+        "column": 7,
+        "ply": 28,
+        "options": [
+          3,
+          5,
+          7
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "114444422222566666412111553673",
+        "column": 3,
+        "ply": 30,
+        "options": [
+          3,
+          5,
+          7
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "1144444222225666664121115536733355",
+        "column": 5,
+        "ply": 34,
+        "options": [
+          3,
+          5,
+          7
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "43444",
+        "column": 4,
+        "ply": 5,
+        "options": [
+          3,
+          4
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "4344447543222222553375511166",
+        "column": 6,
+        "ply": 28,
+        "options": [
+          1,
+          5,
+          6,
+          7
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "233333444777737711621111",
+        "column": 4,
+        "ply": 24,
+        "options": [
+          2,
+          4,
+          5
+        ],
+        "opp_safe_replies": 1
+      }
+    ],
+    "bruneton_az": [
+      {
+        "moves_before": "114444422222566",
+        "column": 6,
+        "ply": 15,
+        "options": [
+          5,
+          6
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "171444446666664311352273222277771135555",
+        "column": 5,
+        "ply": 39,
+        "options": [
+          3,
+          5
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "43444",
+        "column": 4,
+        "ply": 5,
+        "options": [
+          3,
+          4
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "434444754",
+        "column": 3,
+        "ply": 9,
+        "options": [
+          1,
+          2,
+          3,
+          5,
+          7
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "4344447543222",
+        "column": 2,
+        "ply": 13,
+        "options": [
+          1,
+          2,
+          3,
+          5,
+          7
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "225",
+        "column": 4,
+        "ply": 3,
+        "options": [
+          3,
+          4,
+          5,
+          7
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "2333334",
+        "column": 4,
+        "ply": 7,
+        "options": [
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "4744442321612223",
+        "column": 3,
+        "ply": 16,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          7
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "66454444413",
+        "column": 3,
+        "ply": 11,
+        "options": [
+          1,
+          2,
+          3,
+          5,
+          7
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "664544444133222",
+        "column": 2,
+        "ply": 15,
+        "options": [
+          1,
+          2,
+          3,
+          5,
+          7
+        ],
+        "opp_safe_replies": 1
+      }
+    ],
+    "nn_az_6x64_mcts200": [
+      {
+        "moves_before": "1144444222",
+        "column": 2,
+        "ply": 10,
+        "options": [
+          2,
+          5
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "11444442222265",
+        "column": 6,
+        "ply": 14,
+        "options": [
+          4,
+          6,
+          7
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "114444422222656666",
+        "column": 4,
+        "ply": 18,
+        "options": [
+          2,
+          4,
+          6
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "1144444222226566664152156711",
+        "column": 3,
+        "ply": 28,
+        "options": [
+          3,
+          5,
+          7
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "11444442222265666641521567113355",
+        "column": 5,
+        "ply": 32,
+        "options": [
+          3,
+          5,
+          7
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "72645444555433545666722277773333662",
+        "column": 2,
+        "ply": 35,
+        "options": [
+          1,
+          2
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "72655554333332447666222532577761671111",
+        "column": 1,
+        "ply": 38,
+        "options": [
+          1,
+          4
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "354544432154",
+        "column": 6,
+        "ply": 12,
+        "options": [
+          2,
+          3,
+          4,
+          6
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "43444",
+        "column": 4,
+        "ply": 5,
+        "options": [
+          3,
+          4
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "222243333544",
+        "column": 4,
+        "ply": 12,
+        "options": [
+          1,
+          4
+        ],
+        "opp_safe_replies": 1
+      }
+    ],
+    "nn_ppo_6x64_mcts200": [
+      {
+        "moves_before": "1144444222",
+        "column": 2,
+        "ply": 10,
+        "options": [
+          2,
+          5
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "514367444463322577666776471",
+        "column": 3,
+        "ply": 27,
+        "options": [
+          1,
+          3,
+          5
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "43444",
+        "column": 4,
+        "ply": 5,
+        "options": [
+          3,
+          4
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "7534444",
+        "column": 4,
+        "ply": 7,
+        "options": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "753444444",
+        "column": 3,
+        "ply": 9,
+        "options": [
+          1,
+          2,
+          3,
+          5,
+          7
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "6444464",
+        "column": 6,
+        "ply": 7,
+        "options": [
+          2,
+          6
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "644446664622242253526177777711155151",
+        "column": 5,
+        "ply": 36,
+        "options": [
+          3,
+          5
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "5655544444455",
+        "column": 6,
+        "ply": 13,
+        "options": [
+          1,
+          2,
+          3,
+          6,
+          7
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "565554444445566666333333227117777711222",
+        "column": 2,
+        "ply": 39,
+        "options": [
+          1,
+          2
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "56555454444234611657",
+        "column": 6,
+        "ply": 20,
+        "options": [
+          2,
+          6,
+          7
+        ],
+        "opp_safe_replies": 1
+      }
+    ],
+    "pons_perfect": [
+      {
+        "moves_before": "114444422222343365533",
+        "column": 5,
+        "ply": 21,
+        "options": [
+          5,
+          6,
+          7
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "3545444354425255",
+        "column": 6,
+        "ply": 16,
+        "options": [
+          6,
+          7
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "43444",
+        "column": 4,
+        "ply": 5,
+        "options": [
+          3,
+          4
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "22433334441455555634663522126211161",
+        "column": 6,
+        "ply": 35,
+        "options": [
+          6,
+          7
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "23333244441455555634663522126211161",
+        "column": 6,
+        "ply": 35,
+        "options": [
+          6,
+          7
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "5333355547",
+        "column": 4,
+        "ply": 10,
+        "options": [
+          4,
+          5
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "56666555325",
+        "column": 2,
+        "ply": 11,
+        "options": [
+          2,
+          6
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "7222562566564664554442",
+        "column": 4,
+        "ply": 22,
+        "options": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "72225625665646645544424537",
+        "column": 3,
+        "ply": 26,
+        "options": [
+          1,
+          2,
+          3,
+          7
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "7222562566564664554442453733",
+        "column": 3,
+        "ply": 28,
+        "options": [
+          1,
+          2,
+          3,
+          7
+        ],
+        "opp_safe_replies": 1
+      }
+    ],
+    "nn_ppo_from_sup_policy": [
+      {
+        "moves_before": "1144444222",
+        "column": 2,
+        "ply": 10,
+        "options": [
+          2,
+          5
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "514664444666232222",
+        "column": 4,
+        "ply": 18,
+        "options": [
+          2,
+          4,
+          6
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "514664444666232222432333",
+        "column": 6,
+        "ply": 24,
+        "options": [
+          1,
+          3,
+          5,
+          6,
+          7
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "51466444466623222243233363",
+        "column": 5,
+        "ply": 26,
+        "options": [
+          1,
+          5,
+          7
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "51466444466623222243233363551117",
+        "column": 1,
+        "ply": 32,
+        "options": [
+          1,
+          5,
+          7
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "514664444666232222432333635511171155",
+        "column": 5,
+        "ply": 36,
+        "options": [
+          5,
+          7
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "43444",
+        "column": 4,
+        "ply": 5,
+        "options": [
+          3,
+          4
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "22545544444555",
+        "column": 2,
+        "ply": 14,
+        "options": [
+          1,
+          2,
+          3,
+          6
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "255541",
+        "column": 4,
+        "ply": 6,
+        "options": [
+          4,
+          5
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "25554144444221",
+        "column": 2,
+        "ply": 14,
+        "options": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "opp_safe_replies": 1
+      }
+    ],
+    "nn_distill_az_2x32_policy": [
+      {
+        "moves_before": "43444",
+        "column": 4,
+        "ply": 5,
+        "options": [
+          3,
+          4
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "2333334",
+        "column": 4,
+        "ply": 7,
+        "options": [
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "22433337144377",
+        "column": 5,
+        "ply": 14,
+        "options": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "65755566657677447544446712222",
+        "column": 2,
+        "ply": 29,
+        "options": [
+          1,
+          2,
+          3
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "65755566657677447544446712222221111",
+        "column": 1,
+        "ply": 35,
+        "options": [
+          1,
+          3
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "55765566664452222244442",
+        "column": 6,
+        "ply": 23,
+        "options": [
+          1,
+          3,
+          5,
+          6,
+          7
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "55765566664452222244442657777711111",
+        "column": 1,
+        "ply": 35,
+        "options": [
+          1,
+          3
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "557656766222226777557253333634111131",
+        "column": 1,
+        "ply": 36,
+        "options": [
+          1,
+          4
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "6444464",
+        "column": 6,
+        "ply": 7,
+        "options": [
+          2,
+          6
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "5655544444455",
+        "column": 6,
+        "ply": 13,
+        "options": [
+          1,
+          2,
+          3,
+          6,
+          7
+        ],
+        "opp_safe_replies": 1
+      }
+    ],
+    "nn_ens3_score_8x128_policy": [
+      {
+        "moves_before": "1144444222",
+        "column": 2,
+        "ply": 10,
+        "options": [
+          2,
+          5
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "11444442222265",
+        "column": 6,
+        "ply": 14,
+        "options": [
+          4,
+          6,
+          7
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "114444422222656666",
+        "column": 4,
+        "ply": 18,
+        "options": [
+          2,
+          4,
+          6
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "354544432154",
+        "column": 6,
+        "ply": 12,
+        "options": [
+          2,
+          3,
+          4,
+          6
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "43444",
+        "column": 4,
+        "ply": 5,
+        "options": [
+          3,
+          4
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "525552",
+        "column": 4,
+        "ply": 6,
+        "options": [
+          4,
+          6
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "434444665722654666577777555111",
+        "column": 1,
+        "ply": 30,
+        "options": [
+          1,
+          2,
+          3
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "43444466572265466657777755511113222231",
+        "column": 1,
+        "ply": 38,
+        "options": [
+          1,
+          3
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "224344446657654666577777555111",
+        "column": 1,
+        "ply": 30,
+        "options": [
+          1,
+          2,
+          3
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "22434444665765466657777755511113222231",
+        "column": 1,
+        "ply": 38,
+        "options": [
+          1,
+          3
+        ],
+        "opp_safe_replies": 1
+      }
+    ],
+    "nn_ens3_score_8x128_mcts200": [
+      {
+        "moves_before": "354544432154",
+        "column": 6,
+        "ply": 12,
+        "options": [
+          2,
+          3,
+          4,
+          6
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "43444",
+        "column": 4,
+        "ply": 5,
+        "options": [
+          3,
+          4
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "6444464",
+        "column": 6,
+        "ply": 7,
+        "options": [
+          2,
+          6
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "755554334434475674663357211731161667",
+        "column": 1,
+        "ply": 36,
+        "options": [
+          1,
+          2
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "566665553256333",
+        "column": 2,
+        "ply": 15,
+        "options": [
+          1,
+          2
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "5666",
+        "column": 6,
+        "ply": 4,
+        "options": [
+          3,
+          6
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "566665553256333",
+        "column": 2,
+        "ply": 15,
+        "options": [
+          1,
+          2
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "7473234443356667",
+        "column": 4,
+        "ply": 16,
+        "options": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "7473234443356667434666",
+        "column": 5,
+        "ply": 22,
+        "options": [
+          1,
+          3,
+          5,
+          7
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "74732344433566674346665355",
+        "column": 5,
+        "ply": 26,
+        "options": [
+          1,
+          5,
+          7
+        ],
+        "opp_safe_replies": 1
+      }
+    ],
+    "nn_score_8x128_s0_r1_mcts200": [
+      {
+        "moves_before": "354544432154",
+        "column": 6,
+        "ply": 12,
+        "options": [
+          2,
+          3,
+          4,
+          6
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "43444",
+        "column": 4,
+        "ply": 5,
+        "options": [
+          3,
+          4
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "6444464",
+        "column": 6,
+        "ply": 7,
+        "options": [
+          2,
+          6
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "61764556651",
+        "column": 1,
+        "ply": 11,
+        "options": [
+          1,
+          2,
+          6
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "566665553256333",
+        "column": 2,
+        "ply": 15,
+        "options": [
+          1,
+          2
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "711343333666611",
+        "column": 1,
+        "ply": 15,
+        "options": [
+          1,
+          7
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "5666",
+        "column": 6,
+        "ply": 4,
+        "options": [
+          3,
+          6
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "566665553256333",
+        "column": 2,
+        "ply": 15,
+        "options": [
+          1,
+          2
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "7473234443356667",
+        "column": 4,
+        "ply": 16,
+        "options": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "opp_safe_replies": 1
+      },
+      {
+        "moves_before": "7473234443356667434666",
+        "column": 5,
+        "ply": 22,
+        "options": [
+          1,
+          3,
+          5,
+          7
+        ],
+        "opp_safe_replies": 1
+      }
+    ]
+  },
+  "unsolved_lookups": 0,
+  "run": "top8_o100_mcts_fixed",
+  "games": 9000,
+  "min_ply": 0,
+  "solver": [
+    {
+      "solved": 0,
+      "failed": 0,
+      "seconds": 0.0
+    },
+    {
+      "solved": 104156,
+      "failed": 0,
+      "failed_examples": [],
+      "seconds": 89.8
+    }
+  ]
+}
