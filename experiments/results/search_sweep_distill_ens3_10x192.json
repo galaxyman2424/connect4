@@ -1,0 +1,119 @@
+{
+  "run": "distill_ens3_10x192",
+  "model": "/home/connor/projects/introAI/connect4/runs/distill_ens3_10x192/best.npz",
+  "positions": 3000,
+  "benchmark": "/home/connor/projects/introAI/connect4/data/accuracy_positions.csv",
+  "c_puct": 1.5,
+  "exact_from": 0,
+  "root_exact_from": 0,
+  "results": {
+    "wdl": [
+      {
+        "sims": 0,
+        "optimal": 0.9693,
+        "optimal_ci95": [
+          0.9625,
+          0.9749
+        ],
+        "keeps_nl": 0.9873,
+        "keeps_nl_ci95": [
+          0.9817,
+          0.9913
+        ],
+        "by_bucket": {
+          "8-11": 0.944,
+          "12-15": 0.946,
+          "16-19": 0.954,
+          "20-23": 0.986,
+          "24-27": 0.996,
+          "28-30": 0.99
+        },
+        "ms_per_position": 0.45
+      },
+      {
+        "sims": 50,
+        "optimal": 0.9743,
+        "optimal_ci95": [
+          0.968,
+          0.9794
+        ],
+        "keeps_nl": 0.9934,
+        "keeps_nl_ci95": [
+          0.989,
+          0.9961
+        ],
+        "by_bucket": {
+          "8-11": 0.95,
+          "12-15": 0.95,
+          "16-19": 0.964,
+          "20-23": 0.992,
+          "24-27": 0.998,
+          "28-30": 0.992
+        },
+        "ms_per_position": 6.38,
+        "tree": {
+          "pv_len_mean": 5.86,
+          "pv_len_p90": 11,
+          "max_depth_mean": 5.96,
+          "root_children_visited_mean": 2.79
+        }
+      },
+      {
+        "sims": 200,
+        "optimal": 0.9763,
+        "optimal_ci95": [
+          0.9703,
+          0.9812
+        ],
+        "keeps_nl": 0.9953,
+        "keeps_nl_ci95": [
+          0.9914,
+          0.9975
+        ],
+        "by_bucket": {
+          "8-11": 0.958,
+          "12-15": 0.95,
+          "16-19": 0.968,
+          "20-23": 0.992,
+          "24-27": 0.998,
+          "28-30": 0.992
+        },
+        "ms_per_position": 21.07,
+        "tree": {
+          "pv_len_mean": 7.69,
+          "pv_len_p90": 16,
+          "max_depth_mean": 8.1,
+          "root_children_visited_mean": 2.84
+        }
+      },
+      {
+        "sims": 800,
+        "optimal": 0.9767,
+        "optimal_ci95": [
+          0.9706,
+          0.9815
+        ],
+        "keeps_nl": 0.9963,
+        "keeps_nl_ci95": [
+          0.9926,
+          0.9981
+        ],
+        "by_bucket": {
+          "8-11": 0.958,
+          "12-15": 0.954,
+          "16-19": 0.966,
+          "20-23": 0.992,
+          "24-27": 0.998,
+          "28-30": 0.992
+        },
+        "ms_per_position": 70.11,
+        "tree": {
+          "pv_len_mean": 8.81,
+          "pv_len_p90": 19,
+          "max_depth_mean": 9.66,
+          "root_children_visited_mean": 2.88
+        }
+      }
+    ]
+  }
+}
