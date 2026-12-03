@@ -670,6 +670,9 @@ def main(argv=None):
                     help="bot whose Elo is fixed (default: the roster's anchor, else kaggle_negamax:1000)")
     ap.add_argument("--boot", type=int, default=500, help="bootstrap resamples for Elo CIs")
     ap.add_argument("--resume", action="store_true")
+    ap.add_argument("--gauntlet", default=None, metavar="NAME",
+                    help="only play the games that involve this bot (e.g. pons_perfect): every other "
+                         "bot plays it, but not each other")
     ap.add_argument("--move-timeout", type=float, default=10.0,
                     help="seconds a bot may think about one move before it forfeits the game (0 = no limit)")
     ap.add_argument("--game-timeout", type=float, default=300.0,
@@ -722,6 +725,10 @@ def main(argv=None):
     games_path = os.path.join(out_dir, "games.csv")
     openings = random_openings(a.openings, a.seed)
     all_tasks = schedule(list(entries), openings, a.seed)
+    if a.gauntlet:
+        if a.gauntlet not in entries:
+            sys.exit("--gauntlet %s is not in the line-up (%s)" % (a.gauntlet, ", ".join(entries)))
+        all_tasks = [t for t in all_tasks if a.gauntlet in (t[0], t[1])]
 
     if a.summary_only:
         if not os.path.isfile(games_path):
