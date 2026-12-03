@@ -459,6 +459,48 @@ class PonsTrap(_Base):
         return self._done(col, t0, score=sc[col])
 
 
+class SolverVetoNet(_Base):
+    """One of our nets with Pons' solver as a safety net ('veto:<nn spec>').
+
+    The net searches as usual (its MCTS is what sets the traps that make opponents go
+    wrong).  The solver only checks the result: if the net's move would give away the
+    game-theoretic value, the bot plays the value-keeping move the net searched most
+    instead.  In won positions it plays Pons' fastest win (no trap can help there, and it
+    is where the nets throw games away).  So it can never do worse than the position is
+    worth, but keeps the net's way of choosing among safe moves.  Cost: one exact solve
+    plus the net's search per move."""
+
+    def __init__(self, inner, name):
+        super().__init__()
+        from experiments.common import SOLVER_BIN
+        if not (os.path.isfile(SOLVER_BIN) and os.access(SOLVER_BIN, os.X_OK)):
+            raise BotUnavailable("Pons solver not built - run: cd tools/pons && make c4solver")
+        from tools.solver import Solver
+        self.solver = Solver(timeout=120)
+        self.inner = inner                 # an Ours(...) wrapping the net agent
+        self.name = name
+        self.vetoes = 0
+
+    def choose(self, board):
+        t0 = time.perf_counter()
+        sc = self.solver.solve_all(board.to_move_string())
+        best = max(v for v in sc if v is not None)
+        if best > 0:
+            col = min((c for c in range(COLS) if sc[c] == best), key=lambda c: _RANK[c])
+            return self._done(col, t0, score=best)
+        state = (best > 0) - (best < 0)
+        keep = [c for c in range(COLS) if sc[c] is not None and ((sc[c] > 0) - (sc[c] < 0)) == state]
+        if len(keep) == 1:
+            return self._done(keep[0], t0, score=sc[keep[0]])
+        col = self.inner.choose(board)
+        if col not in keep:
+            self.vetoes += 1
+            info = getattr(self.inner.agent, "last_info", {}) or {}
+            pref = info.get("visits") or info.get("policy") or [0] * COLS     # MCTS visits, else policy
+            col = max(keep, key=lambda c: (pref[c], -_RANK[c]))
+        return self._done(col, t0, score=sc[col])
+
+
 # -------------------------------------------------------------- ours
 class Ours(_Base):
     """Wraps one of our agents (engine.agents / nn.agents)."""

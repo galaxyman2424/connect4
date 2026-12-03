@@ -252,6 +252,22 @@ def nn_entry(spec):
                   "params": {"model": path}, "make": make}
 
 
+def veto_entry(spec):
+    """'veto:<model path>[:mode[:n]]' = the nn: player with Pons' solver as a safety net
+    (arena/adapters.py SolverVetoNet), e.g. veto:runs/score_8x128_s0_r1/best.npz:mcts:200"""
+    inner_name, inner = nn_entry("nn:" + spec[len("veto:"):])
+    name = "veto_" + inner_name[len("nn_"):]
+
+    def make():
+        return A.SolverVetoNet(inner["make"](), name)
+    return name, {"label": inner["label"] + " + solver veto", "group": "ours",
+                  "author": "Connor Thelen", "url": "", "license": "", "lang": "Python / C++",
+                  "algorithm": inner["algorithm"] + " Pons' exact solver vetoes any move that would give "
+                               "away the game-theoretic value (then the most-searched safe move is played); "
+                               "won positions: Pons' fastest win.",
+                  "params": dict(inner["params"]), "make": make}
+
+
 def rl_entry(spec):
     """Dynamic entry for the non-network methods of rl/:
     'evo:<weights.json>[:depth]'    our minimax with evolved heuristic weights (default depth 4)
@@ -287,6 +303,8 @@ def resolve(names, overrides=None):
             key, entry = nn_entry(n)
         elif n.startswith("evo:") or n.startswith("ntuple:"):
             key, entry = rl_entry(n)
+        elif n.startswith("veto:"):
+            key, entry = veto_entry(n)
         elif n in BOTS:
             key, entry = n, dict(BOTS[n])
             params = dict(entry["params"])
