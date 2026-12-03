@@ -350,6 +350,115 @@ class PonsSolver(_Base):
         return self._done(col, t0, score=best)
 
 
+# Opponent error rates measured in the top8_o100_mcts_fixed arena (research/trap_moves.py),
+# by what the previous move left the opponent: exactly one safe reply that no 1-ply tactic
+# points to ("quiet"), one safe reply that is an obvious win/block ("tactical"), 2, or 3+.
+TRAP_ERROR_RATES = {"quiet_only": 0.091, "tactical_only": 0.005, "two_safe": 0.052, "three_plus": 0.024}
+
+
+def _tactical_columns(moves):
+    """Columns the side to move is pushed to by 1-ply tactics (its immediate wins, else the
+    opponent's immediate wins it must block).  Empty = a quiet position."""
+    g = [[0] * COLS for _ in range(ROWS)]
+    h = [0] * COLS
+    for i, ch in enumerate(moves):
+        c = int(ch) - 1
+        g[h[c]][c] = 1 + (i % 2)
+        h[c] += 1
+
+    def wins_at(r, c, p):
+        for dr, dc in ((0, 1), (1, 0), (1, 1), (1, -1)):
+            n = 1
+            for s in (1, -1):
+                rr, cc = r + s * dr, c + s * dc
+                while 0 <= rr < ROWS and 0 <= cc < COLS and g[rr][cc] == p:
+                    n += 1
+                    rr += s * dr
+                    cc += s * dc
+            if n >= 4:
+                return True
+        return False
+
+    me = 1 + (len(moves) % 2)
+    legal = [c for c in range(COLS) if h[c] < ROWS]
+    win = {c for c in legal if wins_at(h[c], c, me)}
+    return win or {c for c in legal if wins_at(h[c], c, 3 - me)}
+
+
+class PonsTrap(_Base):
+    """Pons' solver plus trap-setting: never gives away the game-theoretic value, and among
+    the moves that keep it, plays the one most likely to make the opponent go wrong.
+
+    * won position: exactly like pons_perfect (fastest win) - the opponent can't go wrong
+      any more, so tricks gain nothing and only give it extra moves.
+    * drawn position: among the drawing moves, the one whose position is hardest for the
+      opponent to answer without losing (see below).
+    * lost position: among all moves (they all lose against perfect play), the one hardest
+      for the opponent to answer without letting the win slip.  Pons instead plays the
+      slowest loss, with no regard for how easy the win is to find.
+
+    'Hardest' = highest estimated error probability of the opponent's reply, from the rates
+    measured in our own arena (TRAP_ERROR_RATES), by how many replies keep the opponent's
+    value and whether the only one is a quiet move.  Ties: fewer safe replies, then (lost)
+    the slower loss / (drawn) Pons' central-column order.  One exact solve of the position
+    plus one weak (win/draw/loss) solve per candidate move: about 2-8x Pons' time per move.
+
+    lost=0 / drawn=0 switch the trap rule off in lost / drawn positions (Pons' choice there),
+    to measure where the gain comes from: --set pons_trap.lost=0"""
+
+    def __init__(self, lost=1, drawn=1):
+        super().__init__()
+        from experiments.common import SOLVER_BIN
+        if not (os.path.isfile(SOLVER_BIN) and os.access(SOLVER_BIN, os.X_OK)):
+            raise BotUnavailable("Pons solver not built - run: cd tools/pons && make c4solver")
+        from tools.solver import Solver
+        self.solver = Solver(timeout=120)
+        self.weak = Solver(timeout=120, weak=True)
+        self.use_lost, self.use_drawn = bool(int(lost)), bool(int(drawn))
+        self.name = "pons_trap"
+        self.last_trap = None          # (bucket, safe replies) of the last trap move, for logging
+
+    def _reply_difficulty(self, moves):
+        """(estimated opponent error probability, -number of safe replies) for the side to move."""
+        sc = self.weak.solve_all(moves)
+        signs = [None if v is None else (v > 0) - (v < 0) for v in sc]
+        best = max(s for s in signs if s is not None)
+        safe = [c for c in range(COLS) if signs[c] == best]
+        if len(safe) == 1:
+            b = "tactical_only" if safe[0] in _tactical_columns(moves) else "quiet_only"
+        else:
+            b = "two_safe" if len(safe) == 2 else "three_plus"
+        return TRAP_ERROR_RATES[b], -len(safe), b
+
+    def choose(self, board):
+        t0 = time.perf_counter()
+        moves = board.to_move_string()
+        sc = self.solver.solve_all(moves)
+        best = max(v for v in sc if v is not None)
+        pons_col = min((c for c in range(COLS) if sc[c] == best), key=lambda c: _RANK[c])
+        state = (best > 0) - (best < 0)
+        if state > 0 or (state == 0 and not self.use_drawn) or (state < 0 and not self.use_lost):
+            self.last_trap = None
+            return self._done(pons_col, t0, score=best)
+        keep = [c for c in range(COLS) if sc[c] is not None and ((sc[c] > 0) - (sc[c] < 0)) == state]
+        if len(keep) == 1:
+            self.last_trap = None
+            return self._done(keep[0], t0, score=best)
+        ranked = []
+        for c in keep:
+            child = moves + str(c + 1)
+            if len(child) == ROWS * COLS:                       # board full: no reply at all
+                ranked.append(((0.0, 0, sc[c], -_RANK[c]), c, None))
+                continue
+            p_err, neg_safe, b = self._reply_difficulty(child)
+            # lost: prefer slower losses among equally hard moves; drawn: Pons' column order
+            tie = sc[c] if state < 0 else 0
+            ranked.append(((p_err, neg_safe, tie, -_RANK[c]), c, b))
+        key, col, b = max(ranked)
+        self.last_trap = (b, -key[1])
+        return self._done(col, t0, score=sc[col])
+
+
 # -------------------------------------------------------------- ours
 class Ours(_Base):
     """Wraps one of our agents (engine.agents / nn.agents)."""

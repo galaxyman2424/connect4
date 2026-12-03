@@ -643,7 +643,7 @@ def schedule(order, openings, seed):
 
 
 def _slowness(name):
-    slow = {"plkmo_az": 5, "bruneton_az": 4, "ours_level10": 4, "alfo_mcts": 3, "pons_perfect": 2}
+    slow = {"plkmo_az": 5, "bruneton_az": 4, "ours_level10": 4, "alfo_mcts": 3, "pons_perfect": 2, "pons_trap": 3}
     if name in slow:
         return slow[name]
     return 3 if (name.startswith("nn_") and "_mcts" in name) else 1

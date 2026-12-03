@@ -20,6 +20,16 @@ BOTS = {
         "algorithm": "Exact solver: negamax + alpha-beta on bitboards, transposition table, "
                      "iterative null-window search, opening book. Never makes a mistake.",
         "params": {}, "make": lambda: A.PonsSolver()},
+    "pons_trap": {
+        "label": "Pons solver + trap setting (ours)", "group": "ours",
+        "author": "Pascal Pons (solver); trap rule ours", "url": GH + "PascalPons/connect4", "commit": "d6ba50d",
+        "license": "AGPL-3.0", "lang": "C++ / Python",
+        "algorithm": "Never gives away the game-theoretic value (exact solver). Among the moves that keep "
+                     "it, in drawn and lost positions, plays the one that leaves the opponent the hardest "
+                     "reply: fewest safe replies, preferring a single quiet one (error rates measured in "
+                     "our arena). Won positions: fastest win, like Pons.",
+        "params": {"lost": 1, "drawn": 1},
+        "make": lambda lost=1, drawn=1: A.PonsTrap(int(lost), int(drawn))},
     "bruneton_az": {
         "label": "AlphaZero (Bruneton et al.)", "group": "open source",
         "author": "J.-P. Bruneton, A. Douin, V. Reverdy",
